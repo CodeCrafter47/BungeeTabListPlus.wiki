@@ -5,4 +5,4 @@ Welcome to the BungeeTabListPlus wiki!
 * [List of all Variables](variables)
 
 #####Howto
-* [Howto: change the number of slots in the tablist](Howto: change the number of slots in the tablist )
+* [Howto: change the number of slots in the tablist](Howto: change the number of slots in the tablist  )
