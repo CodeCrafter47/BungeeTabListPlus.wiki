@@ -89,3 +89,5 @@ This is the main layout of a tablist.
 
 `{fillplayers}` is the point where the players will be filled in (depending on the setting of `groupLines`). You don't have to use `{fillplayers}` at all, or you can use it multiple times. You think it doesn't make sense filling in the same players twice? Well thats right but you can use `{fillplayers:<server>}` were you replace <server> by the name of one of your servers (e.g. `{fillplayers:lobby}`) and it will fill in all players which are on that server (this is independent of the setting of `groupPlayers`).
 There is also `{fillplayers:<group>}` which does fill in all players from a specific permission group.
+
+`[ALIGN BOTTOM]` tells BungeeTabListPlus that this slot and all following should be at the bottom of the tablist. You can leave this it you don't want anything to be displayed at the bottom of the tablist. This should only be there once.
