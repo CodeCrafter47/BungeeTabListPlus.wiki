@@ -1,0 +1,47 @@
+# config.yml
+config.yml is the main configuration of the plugin
+* `tablistUpdateIntervall: 5`
+
+This is the time in seconds after which the tablist will resend to all players. You can also use values below 1, for example 0.1 will update the tablist 10 times per second. Setting this to -1 will disable continous updates of the tablist. Default value ist 5.
+* `updateOnPlayerJoinLeave: true`
+
+Whether the tablist should be updated when a player joins or leaves the network. Setting this to false can improve performance on big servers. Default is true but you might want to change this depending on your setup.
+* `updateOnServerChange: true`
+
+Whether the tablist should be updated when a player switches the server. Setting this to false can improve performance on big servers. Default is true but you might want to change this depending on your setup.
+* `useScoreboardToBypass16CharLimit: true`
+
+Setting this to true allows you to have more than 16 characters per Slot. Per default this is set to true and I recommend not changing this. This option is compatible with most other scoreboard plugins.
+This works by creating a team for every slot which contains the text as prefix and suffix. Even thought teampackets are bigger than playerlistpackets, this shouln't increase you network traffic, since with this option less packets have to be send.
+
+* `sendPing: true`
+Whether the players ping should be updated on the tablist. Setting this to false will cause the ping to be full for all players. You might want to set this to false to reduce network traffic. I recommend setting this to true.
+
+* serverAlias
+```
+serverAlias:
+  server1: Spawn
+  server2: Creative
+  server3: PvP
+```
+You can define Nicknames for your servers here. These will be used by the {server} variable. This might be usefull if you don't want your players to see the internal server name from bungeecord's config (server1 in the example). Instead they will see the nickname defined here (server1 replaced by Spawn). You can also use colorcodes for example &c is red.
+
+* prefixes
+```
+prefixes:
+  default: ''
+  vip: '&b[VIP]'
+  admin: '&c[A] '
+```
+This allows you to set prefixes for players without using bungeeperms. You can asign a prefix to a permission group. These prefixes will be used if bungeeperms is not installed, or a user doesn't get a prefix from bungeeperms.
+
+* excludeServers
+```
+excludeServers:
+- server2
+- server7
+```
+You can list some servers here which you want to use their own (the bukkit side) tablist. I recommend not to list any of your servers here if you don't know what you are doing. All players which are on one of the servers listed here will not see the tablist provided by this plugin and will instead see the local tablist of the server they are on.
+
+* `autoExcludeServers: false`
+When setting this to true BungeeTabListPlus attempts to automatically detect servers which have a modified tablist. Players on these servers will not see the tablist provided by this plugin and instead see the tablist provided by bukkit/spigot. This is set to false by default since it could be accidentially triggered by other tablist-modifiyng plugins like essentials nicknames / prefixes. You should only change this if you know what you are doing.
