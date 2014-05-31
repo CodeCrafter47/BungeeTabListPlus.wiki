@@ -1,4 +1,3 @@
-# config.yml
 config.yml is the main configuration of the plugin
 * `tablistUpdateIntervall: 5`
 
