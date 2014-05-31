@@ -1,5 +1,6 @@
 There is a folder called `tabLists` and in this folder is one file called default.yml which contains the tablist layout. Seeing this you might wonder why there's a folder if there's only one file in it. This is because you can have multiple tablists. A second tablist is created by making a copy of default.yml and giving it another name (which has to end with `.yml`). After creating a new file you should edit it. Especially important is to change `showTo` which defines who will see a specific tablist.
-_____________________________________________
+
+####Explanation of configuration entries
 
 * `showTo: 'all'`
 
@@ -28,3 +29,63 @@ This is only effective if `groupPlayers` is set to `SERVER`.
 If this is set to false empty servers won't show up in the tablist. If set to true empty servers will also be seen in the tablist.
 
 * **groupLines**
+
+```
+groupLines:
+- '[ALIGN LEFT]&c>>> {server}({server_player_count}):'
+- ' '
+- ' '
+- '{fillplayers}'
+```
+
+This is only effective if `groupPlayers` is set to `SERVER`.
+
+`{fillplayers}` will be replaced with the list of all players on that server here.
+
+These lines will be inserted ones for every server at the position of `{fillplayers}` in `tabList`.
+
+* **playerLines**
+
+```
+playerLines:
+- '{permprefix}{player}{permsuffix}'
+```
+at the place of `{fillplayers}` these lines will be filled in ones for every player.
+
+* **morePlayersLines**
+
+```
+morePlayersLines:
+- '... and {other_count} others'
+```
+
+These lines happen to be used if there isn't enough space for all players an some (`{other_count}`) have to be left out. if you dont want to use those set it to
+```
+morePlayersLines: []
+```
+
+* **tabList**
+
+```
+tabList:
+- '&a>>>>>>>>>>>>'
+- '&aWelcome'
+- '&a<<<<<<<<<<<<'
+- '&a>>>>>>>>>>>>'
+- '&a{player}'
+- '&a<<<<<<<<<<<<'
+- ' '
+- ' '
+- ' '
+- '{fillplayers}'
+- '[ALIGN BOTTOM]&3------------'
+- '&3------------'
+- '&3------------'
+- '&3and some'
+- '&3other text'
+- '&3here'
+```
+This is the main layout of a tablist. 
+
+`{fillplayers}` is the point where the players will be filled in (depending on the setting of `groupLines`). You don't have to use `{fillplayers}` at all, or you can use it multiple times. You think it doesn't make sense filling in the same players twice? Well thats right but you can use `{fillplayers:<server>}` were you replace <server> by the name of one of your servers (e.g. `{fillplayers:lobby}`) and it will fill in all players which are on that server (this is independent of the setting of `groupPlayers`).
+There is also `{fillplayers:<group>}` which does fill in all players from a specific permission group.
