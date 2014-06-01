@@ -91,3 +91,46 @@ This is the main layout of a tablist.
 There is also `{fillplayers:<group>}` which does fill in all players from a specific permission group.
 
 `[ALIGN BOTTOM]` tells BungeeTabListPlus that this slot and all following should be at the bottom of the tablist. You can leave this it you don't want anything to be displayed at the bottom of the tablist. This should only be there once.
+
+####Filling in players
+
+There are many ways players can be filled in:
+
+| | description |
+|----------------|--------------------|
+| `{fillplayers}` | In groupLines: fills in all players on the respective server;</br>In the tabList- section: when groupPlayers is none, it will fill in all players, when groupPlayers is SERVER it will fill in the groupLines one time for each server you have |
+| `{fillplayers:<group>}` | `<group>` has to be replaced by the name of one permission group; fills in all players which have that permission group as main group; when user in groupLines it will fill in all players which have that group and are on the respective server |
+`{fillplayers:<group1>,<group2>}` | same as above, but fills in all players which are either in group1 or in group2
+`{fillplayers:<group>,<server>}` | fills in all players which are in `<group>` and on `<server>`. Should not be used in groupLines
+`{fillplayers:<server>}` | `<server>` has to be replaced by the name of one of your servers; fills in all players which are on that server; Should not be used in groupLines
+`{fillplayers:<server1>,<server2>}` | `<server1>` and `<server2>` should be replaced by the names of two of your servers. Will fill in all players which are either on server1 or on server2; Should not be used in groupLines
+`{fillplayers:currentserver}` | will fill in all players which are on the same server as the viewer; should not be used in groupLines
+`{fillbukkitplayers}` | will fill in the list of players retrieved from the bukkit/spigot server the viewer is on. This way it allows to use bukkit-side tabcolor plugins. **Note:** ping does not work with this, ping of all these players will be full; this can not be used in groupLines
+
+####Sorting players
+
+Per default the players will be filled in, in a more or less random order. But you can change this, so that for example player with higher ranks will be filled in first, or so that players will be ordered alphabetically.
+
+To do so you have to add `[SORT=<rule>]` before `{fillplayers}`. You have to replace `<rule>` by one of the following rules:
+
+rule | description
+------|-----------
+`adminFirst` | will fill in players with higher ranks first
+`youFirst` | will fill in the player that views the tablist first
+`alphabetically` | will fill in the players in an alphabetic order
+
+you can combine multiple sorting rules by comma-separating them: `[SORT=adminFirst,youFirst]` will attempt to order player by rank first, but if two players have the same rank the second rule is used: So if two players have same rank but one of them is the viewer of the tablist so the viewer will see himself being filled in before the other player. Actually both players see a tablist where the players are ordered differently.
+
+####Alignment of slots
+
+By using alignment tags you can force some slots to allways be in the same column. You put these at the beginning of one slot.
+
+alignment tag | description
+-----------|-------------
+`[ALIGN LEFT]` | will force this slot to be in the left column. When used to `{fillplayers}` the first player will be in the left column, the other players follow left-to-right, up-to-down
+`[ALIGN RIGHT]` | will force this slot to be in the right column. When used to `{fillplayers}` the same as above applies
+`[COLUMN=?]` | replace `?` with a number. **Important:** 0 is the left column! will force a slot to allways be in the specified column. when used to `{fillplayers}` the first player will be put in that column and the other players follow below it. So all players will be in the same column.
+
+####Setting the ping of a slot
+
+You can manually set a slot to have a specific ping (does not work for player slots). To do so add `[PING=?]` at the beginning of the slot. `?` has to be replaced by a number representing the ping in milliseconds. '-1' is no connection and 0 to 149 is full connection.
