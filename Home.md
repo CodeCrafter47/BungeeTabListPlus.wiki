@@ -2,6 +2,7 @@ Welcome to the BungeeTabListPlus wiki!
 #####General
 * [config.yml](config.yml)
 * [Setting up BungeeTabListPlus](Setting up BungeeTabListPlus)
+* [Advanced Configuration](Advanced Configuration)
 * [List of all Variables](variables)
 
 #####Howto
