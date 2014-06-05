@@ -1,4 +1,6 @@
 Welcome to the BungeeTabListPlus wiki!
+
+Note: I'm still working on improving this. If you have any suggestions, feel free to tell me.
 #####General
 * [config.yml](config.yml)
 * [Setting up BungeeTabListPlus](Setting up BungeeTabListPlus)
