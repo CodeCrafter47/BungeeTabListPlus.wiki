@@ -47,7 +47,8 @@ tabList:
 ```
 
 #### Two columns lobby server, one column survival server
-![bild](http://www.spigotmc.org/attachments/2014-05-09_13-32-46-png.3027/)
+
+Nearly same as above, only difference is, this uses two columns for the lobby server
 
 ```
 showTo: all
