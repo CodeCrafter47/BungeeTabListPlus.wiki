@@ -102,10 +102,12 @@ There are many ways players can be filled in:
 | `{fillplayers:<group>}` | `<group>` has to be replaced by the name of one permission group; fills in all players which have that permission group as main group; when user in groupLines it will fill in all players which have that group and are on the respective server |
 `{fillplayers:<group1>,<group2>}` | same as above, but fills in all players which are either in group1 or in group2
 `{fillplayers:<group>,<server>}` | fills in all players which are in `<group>` and on `<server>`. Should not be used in groupLines
-`{fillplayers:<server>}` | `<server>` has to be replaced by the name of one of your servers; fills in all players which are on that server; Should not be used in groupLines
-`{fillplayers:<server1>,<server2>}` | `<server1>` and `<server2>` should be replaced by the names of two of your servers. Will fill in all players which are either on server1 or on server2; Should not be used in groupLines
+`{fillplayers:<server>}` | `<server>` has to be replaced by the name of one of your servers; fills in all players which are on that server; Should not be used in groupLines; Instead of simply naming a server you can also use `server#world` which will only fill in players which are on the given server and in the given world
+`{fillplayers:<server1>,<server2>}` | `<server1>` and `<server2>` should be replaced by the names of two of your servers. Will fill in all players which are either on server1 or on server2; Should not be used in groupLines; Instead of simply naming a server you can also use `server#world` which will only fill in players which are on the given server and in the given world
 `{fillplayers:currentserver}` | will fill in all players which are on the same server as the viewer; should not be used in groupLines
 `{fillbukkitplayers}` | will fill in the list of players retrieved from the bukkit/spigot server the viewer is on. This way it allows to use bukkit-side tabcolor plugins. **Note:** ping does not work with this, ping of all these players will be full; this can not be used in groupLines
+
+By writting `[MAXPLAYERS=11]` at the before {fillplayers} you can limit the maximum number of players that is shown.
 
 ####Sorting players
 
