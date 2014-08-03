@@ -13,8 +13,27 @@ Whether the tablist should be updated when a player switches the server. Setting
 Setting this to true allows you to have more than 16 characters per Slot. Per default this is set to true and I recommend not changing this. This option is compatible with most other scoreboard plugins.
 This works by creating a team for every slot which contains the text as prefix and suffix. Even thought teampackets are bigger than playerlistpackets, this shouln't increase you network traffic, since with this option less packets have to be send.
 
+* `charLimit: -1`
+This allows you to limit the number of characters shown in a slot. You can use this to avoid text too long for a slot.
+Color codes do not count as a character; -1 means unlimited.
+
+* `permissionSource: AUTO`
+Allows you to decide where from BungeeTabListPlus should take information like nicknames prefix, suffix and group.
+value | description
+------|-----------
+AUTO | take the best source
+BUKKIT | take information from bukkit/vault
+BUNGEEPERMS | take information from bungeeperms
+BUNGEE | take group from bungee, prefix from config.yml
+
 * `sendPing: true`
 Whether the players ping should be updated on the tablist. Setting this to false will cause the ping to be full for all players. You might want to set this to false to reduce network traffic. I recommend setting this to true.
+
+* `checkForUpdates: true`
+If enabled BungeeTabListPlus will automatically check whether an update is available. You can see whether an update is available by typing `/btlp`. You have to download and install the update yourself.
+
+* `notifyAdminsIfUpdateAvailable: true`
+If this is enabled and the above is enabled, admins will get chat messages telling them that a new version of BungeeTabListPlus is available for download.
 
 * serverAlias
 ```
