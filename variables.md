@@ -4,14 +4,16 @@ These are replaced for the viewing player in most cases, only exception is `play
 
 variable | description
 ---------|------------
-`{name}`,`{player}` | the display-name of the player
+`{name}`,`{player}` | the display-name of the player. It uses the one from bukkit/vault if available, otherwise it uses the one from bungee.
 `{rawname}` | the real username of the player (bypasses nickname plugins)
-`{prefix}` | will be replaced by the prefix from bungeeperms, if available, otherwise with the one configured in [config.yml](config.yml)
-`{suffix}` | will be replaced by the suffix from bungeeperms ,if available, otherwise with an empty string
+`{tabName}` | the playerListName from bukkit/vault
+`{prefix}` | will be replaced by the prefix from the config, from bungeeperms or from bukkit/vault. The plugin looks for a prefix in all three locations in this order and uses the first prefix it finds. You can change the behaviour in [config.yml](config.yml)
+`{prefixColor}` | will be replaced by the two first characters of the prefix assuming this is a colour code.
+`{suffix}` | will be replaced by the suffix from bungeeperm, or from bukkit/vault. The plugin looks for a suffix in those two locations in this order and uses the first suffix it finds. You can change the behaviour in [config.yml](config.yml)
 `{displayprefix}` | will be replaced by the displayprefix from bungeeperms ,if available, otherwise with an empty string
 `{ping}` | the ping of the player (in milliseconds)
 `{group}` | permission group of the user. If a player has multiple groups this will be replaced with his main-group
-`{UUID}` | the UUID of a player
+`{UUID}`, `{uuid}` | the UUID of a player
 `{health}` | health of a player
 `{world}` | name of the world the player is in
 `{level}` | exp level
@@ -43,5 +45,7 @@ variable | description
 `{day}`, `{days}` | days
 `{month}`, `{months}` | month (in numbers)
 `{year}`, `{years}` | current year (four numbers)
+`{color}` | this variable inserts a random color code that changes every second.
+`{color:GREEN,RED} | inserts a green or a red color code. switches every second. You can spezify as many colors as you want. The following colors are available: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE, MAGIC, BOLD, STRIKETHROUGH, UNDERLINE, ITALIC, RESET
 
 
