@@ -35,4 +35,5 @@ You may also use any other player name variable here but I chose `{rawname}` to 
 The `{prefix}` variable will be replaced by the prefix from config.yml. The prefixes are defined per group. That means you should have a group based permission plugin. If you have bungeeperms installed groups will be taken from there in favour. If you have the bukkit-part of this plugin installed the group information for each player is taken from bukkit/vault. Otherwise the groups from bungee's config are used(I don't recommend that).
 
 In the case that for one group there isn't a prefix in config.yml the plugin will look for a prefix in bungeeperms first, if there's no succes it will take the prefix from bukkit/vault and if that's not possible the prefix variable will be replaced by an empty string.
+
 You can change the behaviour from where BungeeTabListPlus takes group and prefix information by changing `premissionSource` in config.yml.
