@@ -37,3 +37,9 @@ The `{prefix}` variable will be replaced by the prefix from config.yml. The pref
 In the case that for one group there isn't a prefix in config.yml the plugin will look for a prefix in bungeeperms first, if there's no succes it will take the prefix from bukkit/vault and if that's not possible the prefix variable will be replaced by an empty string.
 
 You can change the behaviour from where BungeeTabListPlus takes group and prefix information by changing `premissionSource` in config.yml.
+
+In some cases you only want to have a color and not a complete prefix. In this case the `{prefixColor}` variable can be used. It uses the first two characters of the prefix assuming they are a color code:
+```
+playerLines:
+- '{prefixColor}{rawname}'
+```
