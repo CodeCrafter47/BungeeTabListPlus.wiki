@@ -21,6 +21,8 @@ variable | description
 `{factionsWhere}` | name of the faction that has claimed the territory the player is in
 `{factionName}` | name of the faction the player is in
 `{factionMembersOnline}` | number of faction members online
+`{currency}` | currency name singular
+`{currencyPl}` | currency name plural
 
 #####server-bound variables
 In `groupLines` these variables are replaced for the respective server, in `playerLines` for the server of the respective player, otherwise they are replaced for the server of the viewing player
