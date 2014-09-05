@@ -12,6 +12,7 @@ Whether the tablist should be updated when a player switches the server. Setting
 
 Setting this to true allows you to have more than 16 characters per Slot. Per default this is set to true and I recommend not changing this. This option is compatible with most other scoreboard plugins.
 This works by creating a team for every slot which contains the text as prefix and suffix. Even thought teampackets are bigger than playerlistpackets, this shouln't increase you network traffic, since with this option less packets have to be send.
+WARNING: if you are running the 1.8 protocol-build of bungeecord this setting is always enabled.
 * `charLimit: -1`
 
 This allows you to limit the number of characters shown in a slot. You can use this to avoid text too long for a slot.
@@ -63,3 +64,4 @@ You can list some servers here which you want to use their own (the bukkit side)
 * `autoExcludeServers: false`
 
 When setting this to true BungeeTabListPlus attempts to automatically detect servers which have a modified tablist. Players on these servers will not see the tablist provided by this plugin and instead see the tablist provided by bukkit/spigot. This is set to false by default since it could be accidentially triggered by other tablist-modifiyng plugins like essentials nicknames / prefixes. You should only change this if you know what you are doing.
+WARNING: This feature is not available on 1.8 protocol-builds of bungeecord.
