@@ -49,5 +49,6 @@ variable | description
 `{year}`, `{years}` | current year (four numbers)
 `{color}` | this variable inserts a random color code that changes every second.
 `{color:GREEN,RED}` | inserts a green or a red color code. switches every second. You can spezify as many colors as you want. The following colors are available: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE, MAGIC, BOLD, STRIKETHROUGH, UNDERLINE, ITALIC, RESET
+`{onlineState:<server>}` | shows whether a server is online. This requires some additional configuration in config.yml.
 
 
