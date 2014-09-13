@@ -65,3 +65,20 @@ You can list some servers here which you want to use their own (the bukkit side)
 
 When setting this to true BungeeTabListPlus attempts to automatically detect servers which have a modified tablist. Players on these servers will not see the tablist provided by this plugin and instead see the tablist provided by bukkit/spigot. This is set to false by default since it could be accidentially triggered by other tablist-modifiyng plugins like essentials nicknames / prefixes. You should only change this if you know what you are doing.
 WARNING: This feature is not available on 1.8 protocol-builds of bungeecord.
+* `pingDelay: -1`
+
+Intervall (in seconds) at which to ping all the servers of the network to ckeck whether they're online. This is needed for the `{onlineState:SERVER}` variable. If you want to use that variable you have to set this to a positive value (e.g. 10). If you don't use that variable disable that feature by setting this config entry to -1.
+* online text
+```
+online:
+  text: '&2 ON'
+```
+
+This is the replacement for the `{onlineState:SERVER}` variable if the respective server is online.
+* offline text
+```
+offline:
+  text: '&c OFF'
+```
+
+This is the replacement for the `{onlineState:SERVER}` variable if the respective server is offline.
