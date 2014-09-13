@@ -103,6 +103,9 @@ This is the main layout of a tablist.
 There is also `{fillplayers:<group>}` which does fill in all players from a specific permission group.
 
 `[ALIGN BOTTOM]` tells BungeeTabListPlus that this slot and all following should be at the bottom of the tablist. You can leave this it you don't want anything to be displayed at the bottom of the tablist. This should only be there once.
+* `defaultSkin: 'MHF_ArrowRight'`
+
+This is the skin used for all heads which don't belong to a player and don't have been set to a other skin(see below). This has to be a valid playername or UUID(faster, without dashes). You can set this to a name which doesn't belong to player to save bandwidth/ see random skins.
 
 ####Filling in players
 
@@ -148,3 +151,7 @@ alignment tag | description
 ####Setting the ping of a slot
 
 You can manually set a slot to have a specific ping (does not work for player slots). To do so add `[PING=?]` at the beginning of the slot. `?` has to be replaced by a number representing the ping in milliseconds. '-1' is no connection and 0 to 149 is full connection.
+
+####Changing the head/skin of a slot
+
+You change the head beneath the text of a slot manually by adding `[SKIN=Herobrine]` at the beginning of the slot. You can use any valid username or UUID. UUIDs are faster and should be without dashes.
