@@ -40,6 +40,10 @@ Text to show below the tablist. This requires client version 1.8 or higher.
 
 You can use this to disable header/footer if you're using a server side plugin for that.
 
+* `defaultSkin: 'MHF_ArrowRight'`
+
+This is the skin used for all heads which don't belong to a player and don't have been set to a other skin(see below). This has to be a valid playername or UUID(faster, without dashes). You can set this to a name which doesn't belong to player to save bandwidth/ see random skins. See <http://www.reddit.com/r/MinecraftHeads/comments/1m1s0g/official_heads_made_by_mojang_marc/> for cool skins/heads.
+
 * **groupLines**
 
 ```
@@ -103,9 +107,6 @@ This is the main layout of a tablist.
 There is also `{fillplayers:<group>}` which does fill in all players from a specific permission group.
 
 `[ALIGN BOTTOM]` tells BungeeTabListPlus that this slot and all following should be at the bottom of the tablist. You can leave this it you don't want anything to be displayed at the bottom of the tablist. This should only be there once.
-* `defaultSkin: 'MHF_ArrowRight'`
-
-This is the skin used for all heads which don't belong to a player and don't have been set to a other skin(see below). This has to be a valid playername or UUID(faster, without dashes). You can set this to a name which doesn't belong to player to save bandwidth/ see random skins.
 
 ####Filling in players
 
@@ -154,4 +155,4 @@ You can manually set a slot to have a specific ping (does not work for player sl
 
 ####Changing the head/skin of a slot
 
-You change the head beneath the text of a slot manually by adding `[SKIN=Herobrine]` at the beginning of the slot. You can use any valid username or UUID. UUIDs are faster and should be without dashes.
+You change the head beneath the text of a slot manually by adding `[SKIN=Herobrine]` at the beginning of the slot. You can use any valid username or UUID. UUIDs are faster and should be without dashes. See <http://www.reddit.com/r/MinecraftHeads/comments/1m1s0g/official_heads_made_by_mojang_marc/> for cool skins/heads.
