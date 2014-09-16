@@ -151,6 +151,8 @@ defaultSkin: 'MHF_ArrowRight'
 
 *works for every tab_size*
 
+![bild](http://pictures.codecrafter47.dyndns.eu/pictures/global.png)
+
 ```
 # 
 # This the default TabList
