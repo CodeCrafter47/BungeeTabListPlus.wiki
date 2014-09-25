@@ -3,7 +3,7 @@
 You can set a complete custom tabList for a player using BungeeTabListPlus.
 For this you need a class which implements ITabListProvider.
 `TabListManager.setCustomTabList(ProxiedPlayer player, ITabListProvider tablist)` sets a tablist to a player
-`TabListManager.setCustomTabList(ProxiedPlayer player)` removes the custom tablist
+`TabListManager.removeCustomTabList(ProxiedPlayer player)` removes the custom tablist
 you can use one ITabListProvider object for multiple players - however you should not cache Objects of the type `TabList` or `Slot` since the plugin may alter them while updating the tabList for one client.
 the getTabList() method of ITabListProvieder is called every time the tablist is resend to the client. BungeeTabListPlus uses a single thread to update tablists to all players this means that in getTabList() you should not do blocking I/O or sleep.
 To manually update the tabList to a player do `BungeeTabListPlus.getInstance().sendImmediate(ProxiedPlayer player)`.
