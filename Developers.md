@@ -5,7 +5,7 @@ For this you need a class which implements ITabListProvider.
 `TabListManager.setCustomTabList(ProxiedPlayer player, ITabListProvider tablist)` sets a tablist to a player
 `TabListManager.removeCustomTabList(ProxiedPlayer player)` removes the custom tablist
 you can use one ITabListProvider object for multiple players - however you should not cache Objects of the type `TabList` or `Slot` since the plugin may alter them while updating the tabList for one client.
-the getTabList() method of ITabListProvieder is called every time the tablist is resend to the client. BungeeTabListPlus uses a single thread to update tablists to all players this means that in getTabList() you should not do blocking I/O or sleep.
+the getTabList() method of ITabListProvieder is called every time the tablist is resend to the client. BungeeTabListPlus uses a single thread to update tablists to all players this means that in getTabList() you should not do blocking I/O or sleep. It's also important that `getTabList()` must not return null.
 To manually update the tabList to a player do `BungeeTabListPlus.getInstance().sendImmediate(ProxiedPlayer player)`.
 
 ```
@@ -54,3 +54,6 @@ public class Example extends Plugin implements Listener {
 }
 
 ```
+
+#### Adding variables
+You need one class for each variable. That class is required to implement either `Variable` or `PlayerVariable` or `ServerVariable` depending on what you want. Once you have created the class you can register the variable by doing `BungeeTabListPlus.getInstance().getVariablesManager().addVariable(String name, Variable variable);`
