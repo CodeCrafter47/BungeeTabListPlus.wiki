@@ -37,7 +37,9 @@ variable | description
 variable | description
 ---------|------------
 `{player_count}`, `{gcount}`, `{players}` | number of players connected to bungeecord
+`{rplayers}` | number of players connected to a RedisBungee network
 `{players:<server>}` | number of players on <server>; you have to replace <server> with the name of one of your servers
+`{rplayers:<server>}` | number of players on <server> (with RedisBungee API); you have to replace <server> with the name of one of your servers
 `{time}` | current time in format HH:mm:ss
 `{time:<format>}` | time in the given format. for example `{second}` is the same as `{time:ss}`
 `{date}` | date in format dd.MM.yyyy
