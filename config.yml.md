@@ -43,7 +43,16 @@ serverAlias:
   server2: Creative
   server3: PvP
 ```
-You can define Nicknames for your servers here. These will be used by the {server} variable. This might be usefull if you don't want your players to see the internal server name from bungeecord's config (server1 in the example). Instead they will see the nickname defined here (server1 replaced by Spawn). You can also use colorcodes for example &c is red.
+You can define Nicknames for your servers here. These will be used by the {server} variable. This might be useful if you don't want your players to see the internal server name from bungeecord's config (server1 in the example). Instead they will see the nickname defined here (server1 replaced by Spawn). You can also use colorcodes for example &c is red.
+
+* worldAlias
+```
+worldAlias:
+  spawn:world: PvP
+  spawn:hub: Spawn
+  server2:world: Creative
+```
+Works similar to serverAlias. Alias are defined per server and world.
 
 * prefixes
 ```
