@@ -30,7 +30,9 @@ In `groupLines` these variables are replaced for the respective server, in `play
 variable | description
 ---------|------------
 `{server_player_count}` | number of players on the server
+`{server_rplayer_count}` | same as above but for users of RedisBungee
 `{server}` | name of the server
+`{internalServerName}` | same as above but does not check serverAlias.
 
 #####independant variables
 
