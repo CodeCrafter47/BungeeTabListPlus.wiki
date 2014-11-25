@@ -13,7 +13,7 @@ value | description
 `server:<name>` | All players on one specific server will see that tablist. Replace <name> by the name of the server
 `servers:<name1>,<name2>` | same as above but allows for 2 or more servers
 `group:<name>` | All players in a specific permission group will see this tablist. Replace <name> by the name of the group
-`group:<name1>,<name2>,<name3>` | same as above but allows to have 2 or more groups seeing that tablist
+`groups:<name1>,<name2>,<name3>` | same as above but allows to have 2 or more groups seeing that tablist
 
 * `groupPlayers: SERVER`
 
