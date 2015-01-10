@@ -1,5 +1,7 @@
 ####Example providing a custom tabList
 
+**Some of the information is outdated. I will probably provide a better API soon.**
+
 You can set a complete custom tabList for a player using BungeeTabListPlus.
 For this you need a class which implements ITabListProvider.
 `TabListManager.setCustomTabList(ProxiedPlayer player, ITabListProvider tablist)` sets a tablist to a player
