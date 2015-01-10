@@ -44,6 +44,10 @@ You can use this to disable header/footer if you're using a server side plugin f
 
 This is the skin used for all heads which don't belong to a player and don't have been set to a other skin(see below). This has to be a valid playername or UUID(faster, without dashes). You can set this to a name which doesn't belong to player to save bandwidth/ see random skins. See <http://www.reddit.com/r/MinecraftHeads/comments/1m1s0g/official_heads_made_by_mojang_marc/> for cool skins/heads.
 
+* `verticalMode: false`
+
+Setting this to true will cause the tablist to be filled top-to-bottom first. This allows for awesome new designs.
+
 * **groupLines**
 
 ```
@@ -148,6 +152,7 @@ alignment tag | description
 `[ALIGN LEFT]` | will force this slot to be in the left column. When used to `{fillplayers}` the first player will be in the left column, the other players follow left-to-right, up-to-down
 `[ALIGN RIGHT]` | will force this slot to be in the right column. When used to `{fillplayers}` the same as above applies
 `[COLUMN=?]` | replace `?` with a number. **Important:** 0 is the left column! will force a slot to allways be in the specified column. when used to `{fillplayers}` the first player will be put in that column and the other players follow below it. So all players will be in the same column.
+`[ROW=?]` | if verticalMode is set to true you can't use any of the above alignment tags. Instead you have to use this. 0 is the topmost slot, 1 is the one below, ....
 
 ####Setting the ping of a slot
 
