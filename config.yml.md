@@ -91,3 +91,16 @@ offline:
 ```
 
 This is the replacement for the `{onlineState:SERVER}` variable if the respective server is offline.
+
+* `showPlayersInGamemode3: true`
+
+Whether players in suspector mode should appear on the tablist.
+
+* serverPrefixes
+```
+serverPrefixes:
+  Minigames: '&8(&bM&8)'
+  SkyBlock: '&8(&dS&8) '
+```
+
+You can use this to give prefixes to players based on the server they are connected to. The prefixes are inserted using the `{serverPrefix}` variable.
