@@ -23,6 +23,10 @@ variable | description
 `{factionMembersOnline}` | number of faction members online
 `{currency}` | currency name singular
 `{currencyPl}` | currency name plural
+`{playerpoints}` | playerpoints support
+`{insertIfGamemode3:&7}` | inserts the given string if the player is in suspector mode
+`{insertIfHidden:&b&m}` | inserts the given string if the player is hidden (this way you could mark hidden players with a different color instead of hiding them completely)
+`{insertIfServersSame:&f}` | inserts the given text if the player is on the same server as the player which sees the tablist
 
 #####server-bound variables
 In `groupLines` these variables are replaced for the respective server, in `playerLines` for the server of the respective player, otherwise they are replaced for the server of the viewing player
@@ -33,6 +37,7 @@ variable | description
 `{server_rplayer_count}` | same as above but for users of RedisBungee
 `{server}` | name of the server
 `{internalServerName}` | same as above but does not check serverAlias.
+`{serverPrefix}` | inserts the prefix for the server as configured in config.yml
 
 #####independant variables
 
