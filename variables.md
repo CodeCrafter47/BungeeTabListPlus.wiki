@@ -23,7 +23,7 @@ variable | description
 `{factionMembersOnline}` | number of faction members online
 `{currency}` | currency name singular
 `{currencyPl}` | currency name plural
-`{playerpoints}` | playerpoints support
+`{playerPoints}` | playerpoints support
 `{insertIfGamemode3:&7}` | inserts the given string if the player is in suspector mode
 `{insertIfHidden:&b&m}` | inserts the given string if the player is hidden (this way you could mark hidden players with a different color instead of hiding them completely)
 `{insertIfServersSame:&f}` | inserts the given text if the player is on the same server as the player which sees the tablist
