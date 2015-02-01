@@ -20,7 +20,7 @@ variable | description
 `{balance}` | money a player has (taken from vault)
 `{factionsWhere}` | name of the faction that has claimed the territory the player is in
 `{factionName}` | name of the faction the player is in
-`{factionMembersOnline}` | number of faction members online
+`{onlineFactionMembers}` | number of faction members online
 `{currency}` | currency name singular
 `{currencyPl}` | currency name plural
 `{playerPoints}` | playerpoints support
