@@ -13,7 +13,7 @@ tab_size | columns | rows
 80 | 4 | 20
 100 | 5 | 20
 
-*Note:* tab_size > 60 requires client version 1.7.5 or higher. If you 1.8 clients you should set the tab_size to 80.
+*Note:* tab_size > 60 requires client version 1.7.5 or higher. For 1.8 clients the maximum tab_size is 80.
 The values listed above are the most common one's so I recommend using these.
 
 After you've changed the tabsize you should adjust your configuration so that it still looks pretty. This is especially important if the number of columns has changed.
