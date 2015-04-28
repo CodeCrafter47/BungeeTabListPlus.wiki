@@ -2,8 +2,6 @@
 * stop bungeecord
 * download BungeeTabListPlus.jar from [http://www.spigotmc.org/resources/bungeetablistplus.313/](http://www.spigotmc.org/resources/bungeetablistplus.313/)
 * drag'n drop BungeeTabListPlus.jar into bungee's plugins folder
-* download Yamler from [http://www.spigotmc.org/resources/yamler.315/](http://www.spigotmc.org/resources/yamler.315/)
-* drag'n drop Yamler into bungee's plugins folder
 * start bungeecord and then stop it again to edit the configuration
 
 #### Editing the configuration
