@@ -5,4 +5,4 @@ Now you make a copy of `default.yml` and name it `vip.yml`. Actually you can giv
 
 Now you open `vip.yml` and edit. The most important thing is to change `showTo: all` into `showTo: 'group:VIP'`. After you've done that you can change the design so that it looks like a VIP tablist.
 
-Restart bungeecord or use the `/BungeeTabListPlus reload` command and voilà, you've created a special tablist for VIP's. 
+Restart BungeeCord or use the `/BungeeTabListPlus reload` command and voilà, you've created a special tablist for VIP's.
