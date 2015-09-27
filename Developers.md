@@ -13,6 +13,7 @@ Javadoc
 =======
 
 [Bukkit side API](http://codecrafter47.dyndns.eu/javadoc/btlp-bukkit/)
+
 [Bungee side API](http://codecrafter47.dyndns.eu/javadoc/btlp-bungee/)
 
 Bukkit side API
