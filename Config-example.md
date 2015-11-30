@@ -1,6 +1,6 @@
 #### One column per server
 
-![bild](http://www.spigotmc.org/attachments/2014-05-09_13-32-46-png.3027/)
+![bild](https://www.spigotmc.org/attachments/2014-05-09_13-32-46-png.3027/)
 
 *Note: This is for an older version of BungeeTabListPlus. You can still use it but some of the new config entries are missing!*
 
