@@ -196,6 +196,10 @@ Rule | Description
 `teams` | players by teams alphabetically
 `factionfirst` | players which are in the same faction as the player who sees the tablist appear at the top
 `factions` | players by faction alphabetically
+`worldName` | players by the name of the world they are playing on alphabetically
+`playerWorldFirst` | players which are in the same world as the player who sees the tablist appear at the top
+`serverAlphabetically` | players by the name of the server they are playing on alphabetically
+`playerServerFirst` | players which are in the same server as the player who sees the tablist appear at the top
 
 You can combine multiple sorting rules by comma-separating them: `[SORT=adminFirst,youFirst]` will attempt to order player by rank first, but if two players have the same rank the second rule is used: So if two players have same rank but one of them is the viewer of the tablist so the viewer will see himself being filled in before the other player. Actually both players see a tablist where the players are ordered differently.
 
