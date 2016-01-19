@@ -27,6 +27,7 @@ Variable | Description
 `{level}` | exp level
 `{team}` | the scoreboard team the player is part of
 `{balance}` | money a player has (taken from vault)
+`{balance2}` | money a player has (taken from vault), for big numbers it shows e.g. 10k instead of 10000
 `{factionsWhere}` | name of the faction that has claimed the territory the player is in
 `{factionName}` | name of the faction the player is in
 `{factionMembers}` | number of members the faction has
@@ -40,6 +41,7 @@ Variable | Description
 `{SimpleClans_ClanTag}` | clan tag
 `{SimpleClans_ClanTagLabel}` | clan tag label
 `{SimpleClans_ClanColorTag}` | color tag
+`{MVWorldAlias}` | world alias from Multiverse
 `{currency}` | currency name singular
 `{currencyPl}` | currency name plural
 `{playerPoints}` | playerpoints support
