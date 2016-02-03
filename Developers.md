@@ -12,9 +12,9 @@ To get easy access to the required dependencies you should add my maven reposito
 Javadoc
 =======
 
-[Bukkit side API](http://codecrafter47.dyndns.eu/javadoc/btlp-bukkit/)
+[Bukkit side API](http://ci.codecrafter47.dyndns.eu/job/BungeeTabListPlus/codecrafter47.bungeetablistplus$bungeetablistplus-api-bukkit/javadoc/)
 
-[Bungee side API](http://codecrafter47.dyndns.eu/javadoc/btlp-bungee/)
+[Bungee side API](http://ci.codecrafter47.dyndns.eu/job/BungeeTabListPlus/codecrafter47.bungeetablistplus$bungeetablistplus-api-bungee/javadoc/)
 
 Bukkit side API
 ===============
