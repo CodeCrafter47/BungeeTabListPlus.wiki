@@ -52,11 +52,11 @@ config.yml is the main configuration of the plugin
 
   If two servers have the same alias the plugin will group the together if it's configured to group players by server.
 
-* ```
+* ``` 
   worldAlias:
     spawn:world: PvP
     spawn:hub: Spawn
-    server2:world: Creative
+    server2:world: Creative 
   ```
   Works similar to serverAlias. Alias are defined per server and world.
 
@@ -67,11 +67,11 @@ config.yml is the main configuration of the plugin
   ```
   You can set per server prefixes here. The prefixes can be used by using the {serverPrefix} variable.
 
-* ```
+* ``` 
   prefixes:
     default: ''
     vip: '&b[VIP]'
-    admin: '&c[A] '
+    admin: '&c[A] ' 
   ```
   This allows you to set prefixes for players without using BungeePerms or a Bukkit side permission plugin. You can assign a prefix to a permission group.
 
