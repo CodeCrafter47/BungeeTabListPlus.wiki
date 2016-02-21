@@ -11,7 +11,7 @@ Because there are many variables for inserting a player name which are different
 
 Variable | Description
 -------- | -----------
-`{rawname}` | the username the player had chosen whe he/she bought minecraft. Free from any color codes and other modifications.
+`{rawname}` | the username the player chose when he/she bought minecraft. Free from any color codes and other modifications.
 `{player}` or `{name}` | if the bukkit-part of this plugin is installed this variable uses the display name from bukkit. That's the name used in the chat. If the information from bukkit is not available it uses the display name from BungeeCord. That's the one shown in the GLOBAL tablist if you don't use a tablist plugin like BungeeTabListPlus or ProxyTabList.
 `{tabName}` |  if the bukkit-part of this plugin is installed this variable uses the playerlist name from bukkit. That's the name used in the tablist of bukkit. If the information from bukkit is not available it uses the display name from BungeeCord. That's the one shown in the GLOBAL tablist if you don't use a tablist plugin like BungeeTabListPlus or ProxyTabList.
 
