@@ -6,8 +6,15 @@ System Requirements
 
 * BungeeCord version that supports 1.7.2 or newer
 * You can use the plugin with older Minecraft clients by using the ProtocolSupportBungee plugin
-* Your BungeeCord server should have at least 2G ram
 * Java 8
+* Memory requirements: _The memory required by your BungeeCord setup may differ from the values given below, depending on your configuration and other plugins you use._
+
+    Players | Minimum RAM required
+    ------- | --------------------
+    25      | 100MB
+    50      | 250MB
+    100     | 500MB
+    250     | 1GB
 
 Installation
 ------------
