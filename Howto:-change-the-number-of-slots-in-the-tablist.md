@@ -1,8 +1,19 @@
+1.7 and older clients:
+======================
+
 To change the number of slots you have to change bungeecord's config file. When you have opened that you search for
 ```
   tab_size: 60
 ```
-This value is the number of slots on the tablist of the client. You can set it to any value you want but I recommend the following:
+
+1.8 and newer clients:
+======================
+
+The size of the tab list is configured per tab list. Edit the `tab_size` option in default.yml and the other files in the `tabLists` folder.
+
+Possible values:
+================
+`tab_size` represents the number of slots on the tablist of the client. You can set it to any value you want but I recommend the following:
 
 tab_size | columns | rows
 ---------|---------|-----

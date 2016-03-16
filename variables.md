@@ -8,8 +8,16 @@ Variable | Description
 `{rawname}` | the real username of the player (bypasses nickname plugins)
 `{tabName}` | the playerListName from bukkit/vault
 `{prefix}` | will be replaced by the prefix from the config, from BungeePerms or from bukkit/vault. The plugin looks for a prefix in all three locations in this order and uses the first prefix it finds. You can change the behaviour in [config.yml](config.yml)
+`{bungeeperms_prefix}` | will be replaced by the prefix from BungeePerms
+`{bungeeperms_suffix}` | will be replaced by the suffix from BungeePerms
+`{bungeeperms_group}` | will be replaced by the group from BungeePerms
+`{clientVersion}` | Minecraft version the player uses
+`{config_prefix}` | will be replaced by the prefix from the config
 `{prefixColor}` | will be replaced by the two first characters of the prefix assuming this is a colour code.
+`{prefixFormat}` | will be replaced by the two four characters of the prefix.
 `{suffix}` | will be replaced by the suffix from BungeePerms, or from bukkit/vault. The plugin looks for a suffix in those two locations in this order and uses the first suffix it finds. You can change the behaviour in [config.yml](config.yml)
+`{suffixColor}` | will be replaced by the two first characters of the suffix assuming this is a colour code.
+`{suffixFormat}` | will be replaced by the two four characters of the suffix.
 `{displayprefix}` | will be replaced by the displayprefix from bungeeperms ,if available, otherwise with an empty string
 `{ping}` | the ping of the player (in milliseconds)
 `{group}` | permission group of the user. If a player has multiple groups this will be replaced with his main-group
@@ -42,10 +50,18 @@ Variable | Description
 `{SimpleClans_ClanTagLabel}` | clan tag label
 `{SimpleClans_ClanColorTag}` | color tag
 `{MVWorldAlias}` | world alias from Multiverse
+`{permissionsex_prefix}` | will be replaced by the prefix from PermissionsEx
+`{permissionsex_suffix}` | will be replaced by the suffix from PermissionsEx
+`{permissionsex_group}` | will be replaced by the group from PermissionsEx
+`{vault_prefix}` | will be replaced by the prefix from Vault
+`{vault_suffix}` | will be replaced by the suffix from Vault
+`{vault_group}` | will be replaced by the group from Vault
 `{currency}` | currency name singular
 `{currencyPl}` | currency name plural
 `{playerPoints}` | playerpoints support
-`{insertIfGamemode3:&7}` | inserts the given string if the player is in suspector mode
+`{insertIfGamemode3:&7}` | inserts the given string if the player is in spectator mode
+`{insertIfAFK:[AFK]}` | inserts the given string if the player is afk
+`{insertIfNotAFK:...}` | inserts the given string if the player is not afk
 `{insertIfHidden:&b&m}` | inserts the given string if the player is hidden (this way you could mark hidden players with a different color instead of hiding them completely)
 `{insertIfServersSame:&f}` | inserts the given text if the player is on the same server as the player which sees the tablist
 `{insertIfServersDifferent:<text>}` | inserts the given text if the player is on a different server than the player which sees the tablist

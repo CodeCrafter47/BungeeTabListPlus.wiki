@@ -35,7 +35,7 @@ If BungeeTabListPlus_BukkitBridge.jar is installed on the Bukkit server it provi
     <dependency>
         <groupId>codecrafter47.bungeetablistplus</groupId>
         <artifactId>bungeetablistplus-api-bukkit</artifactId>
-        <version>2.2</version>
+        <version>2.4.3</version>
         <scope>provided</scope>
     </dependency>
     ```
@@ -85,7 +85,7 @@ Add a dependency to the BungeeTabListPlus API to your maven project.
 <dependency>
     <groupId>codecrafter47.bungeetablistplus</groupId>
     <artifactId>bungeetablistplus-api-bungee</artifactId>
-    <version>2.2</version>
+    <version>2.4.3</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -184,3 +184,37 @@ Setting a custom tab list for a player
     ```
     BungeeTabListPlusAPI.removeCustomTabList(player);
     ```
+
+Controlling fake players
+------------------------
+
+Get the FakePlayerManager:
+```
+FakePlayerManager fakePlayerManager = BungeeTabListPlusAPI.getFakePlayerManager();
+```
+
+Enable disable fake players from the config randomly joining the game:
+```
+fakePlayerManager.setRandomJoinLeaveEnabled(true);
+fakePlayerManager.setRandomJoinLeaveEnabled(false);
+```
+
+Get all fake players which are displayed in the tab list:
+```
+Collection<FakePlayer> onlineFakePlayers = fakePlayerManager.getOnlineFakePlayers();
+```
+
+Add a fake player to the tab list:
+```
+ServerInfo server = ...;
+FakePlayer fakePlayer = fakePlayerManager.createFakePlayer("Name", server);
+
+fakePlayer.setPing(47);
+fakePlayer.setRandomServerSwitchEnabled(true);
+fakePlayer.setSkin(BungeeTabListPlusAPI.getSkinForPlayer("Herobrine"));
+```
+
+Remove a fake player from the tab list:
+```
+fakePlayerManager.removeFakePlayer(fakePlayer);
+```

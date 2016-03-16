@@ -74,6 +74,8 @@ There is a folder called `tabLists` and in this folder is one file called defaul
 
   Heads in the tab list are a feature which has been added in minecraft version 1.8. You won't see them using older clients.
 
+  You can also set this to the name of a 8x8 pixel .png file you saved in the heads folder, e.g. `colors/blue.png`
+
   This is the skin used for all heads which don't belong to a player and don't have been set to a other skin(see below). This has to be a valid player name or UUID(faster). You can set this to a name which doesn't belong to player to save bandwidth/ see random skins. See <http://www.reddit.com/r/MinecraftHeads/comments/1m1s0g/official_heads_made_by_mojang_marc/> for cool skins/heads.
 
 * `defaultPing: 0`
@@ -82,11 +84,27 @@ There is a folder called `tabLists` and in this folder is one file called defaul
 
 * `autoShrinkTabList: false`
 
-  ** 1.8 ONLY **
+  ** This only works for 1.8 or newer clients **
 
   When enabled the tablist will adjust it's size to the number of players online/ slots used, instead of using the static tab_size set in bungee's config.yml.
 
   Note that this will mess up the formatting of the tab list and tags like `[ALIGN LEFT]` or `[COLUMN=?]` won't work.
+
+* `tab_size: 60`
+
+  Size of the tab list.
+
+  Possible values:
+
+  tab_size | columns | rows
+  ---------|---------|-----
+  20 | 1 | 20
+  30 | 2 | 15
+  40 | 2 | 20
+  60 | 3 | 20
+  80 | 4 | 20
+
+  __Important:__ The size of the tab list for 1.7 and older clients is configured in BungeeCords config.yml. See [Howto: change the number of slots in the tablist](https://github.com/CodeCrafter47/BungeeTabListPlus/wiki/Howto:-change-the-number-of-slots-in-the-tablist) for more information on how to change the size of the tab list.
 
 * `groupPlayers: SERVER`
 
@@ -104,7 +122,7 @@ There is a folder called `tabLists` and in this folder is one file called defaul
 
 * `verticalMode: false`
 
-Setting this to true will cause the tablist to be filled top-to-bottom first. This allows for awesome new designs.
+  Setting this to true will cause the tablist to be filled top-to-bottom first. This allows for awesome new designs.
 
 * ```
   groupLines:
@@ -179,7 +197,9 @@ There are many ways players can be filled in:
 `{fillplayers:currentserver}` | will fill in all players which are on the same server as the viewer; should not be used in groupLines
 `{fillbukkitplayers}` | will fill in the list of players retrieved from the bukkit/spigot server the viewer is on. This way it allows to use bukkit-side tabcolor plugins. **Note:** this can not be used in groupLines
 
-By writting `[MAXPLAYERS=11]` at the before {fillplayers} you can limit the maximum number of players that is shown.
+By writing `[MAXPLAYERS=11]` at the before {fillplayers} you can limit the maximum number of players that is shown.
+
+You can use `[MINSLOTS=X]` in front of {fillplayers} to make the plugin add empty slots after the players until the players and the empty slots fill at least `X` slots.
 
 #### Sorting players
 
@@ -190,6 +210,7 @@ To do so you have to add `[SORT=<rule>]` before `{fillplayers}`. You have to rep
 Rule | Description
 ------|-----------
 `adminFirst` | will fill in players with higher ranks first
+`adminLast` | use this in case the above sorts the players the wrong way
 `youFirst` | will fill in the player that views the tablist first
 `alphabetically` | will fill in the players in an alphabetic order
 `teamfirst` | players which are in the same team as the player who sees the tablist appear at the top
@@ -200,6 +221,7 @@ Rule | Description
 `playerWorldFirst` | players which are in the same world as the player who sees the tablist appear at the top
 `serverAlphabetically` | players by the name of the server they are playing on alphabetically
 `playerServerFirst` | players which are in the same server as the player who sees the tablist appear at the top
+`AFKLast` | players which are afk appear at the end
 
 You can combine multiple sorting rules by comma-separating them: `[SORT=adminFirst,youFirst]` will attempt to order player by rank first, but if two players have the same rank the second rule is used: So if two players have same rank but one of them is the viewer of the tablist so the viewer will see himself being filled in before the other player. Actually both players see a tablist where the players are ordered differently.
 
@@ -221,3 +243,5 @@ You can manually set a slot to have a specific ping (does not work for player sl
 #### Changing the head/skin of a slot
 
 You change the head beneath the text of a slot manually by adding `[SKIN=Herobrine]` at the beginning of the slot. You can use any valid username or UUID. UUIDs are faster. See <http://www.reddit.com/r/MinecraftHeads/comments/1m1s0g/official_heads_made_by_mojang_marc/> for cool skins/heads.
+
+You can also use custom images. To use a custom image place an 8x8 pixel .png file in the heads folder. Then use `[SKIN=myImage.png]`

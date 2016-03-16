@@ -31,6 +31,20 @@ Prefixes are a good way to get colored names in the tablist. To use prefixes the
 playerLines:
 - '{prefix}{rawname}'
 ```
+
+Actually there are a lot of prefix variables available, depending on your preference:
+
+Variable | Description
+-------- | -----------
+`{prefix}` | This is the default. From where the prefix is take depends on the `permissionSource` option in `config.yml`.
+`{config_prefix}` | Prefix as defined in `config.yml`, depends on the value of `permissionSource` to determine from where to get the group information for the player
+`{permissionsex_prefix}` | Prefix from PermissionsEx
+`{vault_prefix}` | Prefix from Vault
+`{bungeeperms_prefix}` | Prefix from BungeePerms
+`{prefixColor}` | First two characters of `{prefix}`
+`{prefixFormat}` | First four characters of `{prefix}`
+`{serverPrefix}` | As configured in `config.yml`. Look for the `serverPrefixes` option there.
+
 You may also use any other player name variable here but I chose `{rawname}` to avoid conflicts that may come up with other plugins when using one of the others. In most cases the others are working too but in a few cases there might be ugly bugs like duplicate prefixes etc.
 
 The `{prefix}` variable will be replaced by the prefix from config.yml. The prefixes are defined per group. That means you should have a group based permission plugin. If you have BungeePerms installed groups will be taken from there in favour. If you have the bukkit-part of this plugin installed the group information for each player is taken from bukkit/vault. Otherwise the groups from bungee's config are used(I don't recommend that).

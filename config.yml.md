@@ -26,6 +26,7 @@ config.yml is the main configuration of the plugin
   | ------| ----------- |
   AUTO | take the best source
   BUKKIT | take information from bukkit/vault
+  BUKKITPERMISSIONSEX | take information from bukkit/pex
   BUNGEEPERMS | take information from bungeeperms
   BUNGEE | take group from bungee, prefix from config.yml
 
@@ -75,7 +76,7 @@ config.yml is the main configuration of the plugin
   ```
   This allows you to set prefixes for players without using BungeePerms or a Bukkit side permission plugin. You can assign a prefix to a permission group.
 
-  Even if BungeePerms is installed or prefixes from a Bukkit side permission plugin is avaible the plugin will preferably use the prefixes defined here.
+  Even if BungeePerms is installed or prefixes from a Bukkit side permission plugin is available the plugin will preferably use the prefixes defined here.
 
 * `pingDelay: -1`
   This is only relevant for the {onlineState} variable which shows whether a server of your network is currently online or offline. To know whether a server is online or offline the plugin needs to periodically ping all your servers. You can choose the interval (in seconds) it does so here. To disable the feature set `pingDelay` to -1.
@@ -92,6 +93,11 @@ config.yml is the main configuration of the plugin
   - Notch
   ```
   In this part of the config you can define a list of "fake" players. They will randomly appear on the tab list. Per default this is an empty list and you should't change it.
+
+  To disable fake players set it to the following(default):
+  ```
+    fakePlayers: []
+    ```
 
 * ```
   excludeServers:
@@ -120,7 +126,8 @@ config.yml is the main configuration of the plugin
 
   When setting this to true BungeeTabListPlus attempts to automatically detect servers which have a modified tablist. Players on these servers will not see the tablist provided by this plugin and instead see the tablist provided by bukkit/spigot. This is set to false by default since it could be accidentally triggered by other tablist-modifying plugins like essentials nicknames / prefixes. You should only change this if you know what you are doing.
 
-  WARNING: This feature is not available on 1.8 protocol-builds of BungeeCord.
+  **Important:** This feature only works for 1.7 and older minecraft clients.
+  **Important:** This feature is not available on 1.8 protocol-builds of BungeeCord.
 
 * `time-zone: Europe/Berlin`
   This is the time zone to use for the {time} variable. It can be full name like `America/Los_Angeles` or a custom id like `GMT+8`.
