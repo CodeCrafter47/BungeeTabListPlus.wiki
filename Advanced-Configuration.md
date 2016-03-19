@@ -21,7 +21,8 @@ There is a folder called `tabLists` and in this folder is one file called defaul
 * `priority: 1`
   If after checking the `showTo` line multiple tab lists still apply to the player the plugin chooses the one with the highest priority.
 
-* ```
+* 
+  ```
   header:
   - ''
   - '&bW'
@@ -53,7 +54,8 @@ There is a folder called `tabLists` and in this folder is one file called defaul
 
   The interval in seconds after which the header animation is updated.
 
-* ```
+* 
+  ```
   footer:
   - "&eWebsite: &4www.example.com\n&eTeamspeak: &4ts3.example.com"
   ```
@@ -124,7 +126,8 @@ There is a folder called `tabLists` and in this folder is one file called defaul
 
   Setting this to true will cause the tablist to be filled top-to-bottom first. This allows for awesome new designs.
 
-* ```
+* 
+  ```
   groupLines:
   - '[ALIGN LEFT]&c>>> {server}({server_player_count}):'
   - ' '
@@ -138,14 +141,16 @@ There is a folder called `tabLists` and in this folder is one file called defaul
 
   These lines will be inserted ones for every server at the position of `{fillplayers}` in `tabList`.
 
-* ```
+* 
+  ```
   playerLines:
   - '{permprefix}{player}{permsuffix}'
   ```
 
   This allows you to change the way players are listed. These lines will be filled in ones for every player.
 
-* ```
+* 
+  ```
   morePlayersLines:
   - '... and {other_count} others'
   ```
@@ -155,7 +160,8 @@ There is a folder called `tabLists` and in this folder is one file called defaul
   morePlayersLines: []
   ```
 
-* ```
+* 
+  ```
   tabList:
   - '&a>>>>>>>>>>>>'
   - '&aWelcome'
