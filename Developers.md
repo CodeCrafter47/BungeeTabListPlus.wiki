@@ -128,7 +128,7 @@ Adding custom placeholders
 Setting a custom tab list for a player
 --------------------------------------
 
-1.  Create a class that extends TabListProvider
+1.  Create a class that implements TabListProvider
     ```
     import codecrafter47.bungeetablistplus.api.bungee.BungeeTabListPlusAPI;
     import codecrafter47.bungeetablistplus.api.bungee.tablist.Slot;
@@ -139,7 +139,7 @@ Setting a custom tab list for a player
 
     import java.lang.Override;
 
-    class MyTabListProvider extends TabListProvider{
+    class MyTabListProvider implements TabListProvider{
         /**
          * This method is periodically invoked by BungeeTabListPlus to update the tablist.
          * <p>
