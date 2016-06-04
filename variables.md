@@ -50,9 +50,6 @@ Variable | Description
 `{SimpleClans_ClanTagLabel}` | clan tag label
 `{SimpleClans_ClanColorTag}` | color tag
 `{MVWorldAlias}` | world alias from Multiverse
-`{permissionsex_prefix}` | will be replaced by the prefix from PermissionsEx
-`{permissionsex_suffix}` | will be replaced by the suffix from PermissionsEx
-`{permissionsex_group}` | will be replaced by the group from PermissionsEx
 `{vault_prefix}` | will be replaced by the prefix from Vault
 `{vault_suffix}` | will be replaced by the suffix from Vault
 `{vault_group}` | will be replaced by the group from Vault

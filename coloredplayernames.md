@@ -38,7 +38,6 @@ Variable | Description
 -------- | -----------
 `{prefix}` | This is the default. From where the prefix is take depends on the `permissionSource` option in `config.yml`.
 `{config_prefix}` | Prefix as defined in `config.yml`, depends on the value of `permissionSource` to determine from where to get the group information for the player
-`{permissionsex_prefix}` | Prefix from PermissionsEx
 `{vault_prefix}` | Prefix from Vault
 `{bungeeperms_prefix}` | Prefix from BungeePerms
 `{prefixColor}` | First two characters of `{prefix}`

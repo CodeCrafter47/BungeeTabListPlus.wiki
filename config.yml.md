@@ -26,7 +26,6 @@ config.yml is the main configuration of the plugin
   | ------| ----------- |
   AUTO | take the best source
   BUKKIT | take information from bukkit/vault
-  BUKKITPERMISSIONSEX | take information from bukkit/pex
   BUNGEEPERMS | take information from bungeeperms
   BUNGEE | take group from bungee, prefix from config.yml
 
