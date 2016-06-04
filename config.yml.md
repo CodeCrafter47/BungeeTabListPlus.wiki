@@ -8,11 +8,6 @@ config.yml is the main configuration of the plugin
 * `updateOnServerChange: true`
 
   Whether the tablist should be updated when a player switches the server. Setting this to false can improve performance on big servers. Default is true but you might want to change this depending on your setup.
-* `useScoreboardToBypass16CharLimit: true`
-
-  This is relevant for 1.7 and older minecraft clients.
-
-  Setting this to true allows you to have more than 16 characters per Slot. Per default this is set to true and I recommend not changing this. This option is compatible with most other scoreboard plugins.
 * `charLimit: -1`
 
   This allows you to limit the number of characters shown in a slot. You can use this to avoid text too long for a slot.

@@ -4,7 +4,7 @@ Installing BungeeTabListPlus
 System Requirements
 -------------------
 
-* BungeeCord version that supports 1.7.2 or newer
+* BungeeCord build 995 or newer
 * You can use the plugin with older Minecraft clients by using the ProtocolSupportBungee plugin
 * Java 8
 * Memory requirements: _The memory required by your BungeeCord setup may differ from the values given below, depending on your configuration and other plugins you use._

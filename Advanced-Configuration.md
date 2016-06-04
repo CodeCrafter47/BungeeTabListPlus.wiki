@@ -106,7 +106,7 @@ There is a folder called `tabLists` and in this folder is one file called defaul
   60 | 3 | 20
   80 | 4 | 20
 
-  __Important:__ The size of the tab list for 1.7 and older clients is configured in BungeeCords config.yml. See [Howto: change the number of slots in the tablist](https://github.com/CodeCrafter47/BungeeTabListPlus/wiki/Howto:-change-the-number-of-slots-in-the-tablist) for more information on how to change the size of the tab list.
+  __Important:__ If you have 1.7 or older clients this should match the tab_size configured in BungeeCords config.yml. See [Howto: change the number of slots in the tablist](https://github.com/CodeCrafter47/BungeeTabListPlus/wiki/Howto:-change-the-number-of-slots-in-the-tablist) for more information on how to change the size of the tab list.
 
 * `groupPlayers: SERVER`
 
