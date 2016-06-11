@@ -12,3 +12,4 @@ Welcome to the BungeeTabListPlus wiki!
 ##### Howto
 * [Howto: change the number of slots in the tablist](https://github.com/CodeCrafter47/BungeeTabListPlus/wiki/Howto:-change-the-number-of-slots-in-the-tablist)
 * [Howto: creating a special tablist for VIP's](https://github.com/CodeCrafter47/BungeeTabListPlus/wiki/Howto:-creating-a-different-tablist-for-VIP%27s)
+* [Integrating with PermissionsEx](PermissionsEx)
