@@ -16,6 +16,8 @@ Javadoc
 
 [Bungee side API](http://ci.codecrafter47.dyndns.eu/job/BungeeTabListPlus/codecrafter47.bungeetablistplus$bungeetablistplus-api-bungee/javadoc/)
 
+[Sponge side API](http://ci.codecrafter47.dyndns.eu/job/BungeeTabListPlus/codecrafter47.bungeetablistplus$bungeetablistplus-api-sponge/javadoc/)
+
 Bukkit side API
 ===============
 
@@ -218,3 +220,50 @@ Remove a fake player from the tab list:
 ```
 fakePlayerManager.removeFakePlayer(fakePlayer);
 ```
+
+Sponge side API
+===============
+
+If BungeeTabListPlus_SpongeBridge.jar is installed on your Sponge server it provides an API allowing developers register custom placeholders.
+
+1.  Add the BungeeTabListPlus dependency to your @Plugin annotation:
+    ```
+    @Plugin(id = "your_id", name = "your_name", version = "your_version", dependencies = {@Dependency(id = "bungeetablistplus")})
+    ```
+    or if you want your plugin to be able to run without BungeeTabListPlus being installed:
+    ```
+    @Plugin(id = "your_id", name = "your_name", version = "your_version", dependencies = {@Dependency(id = "bungeetablistplus", optional = true)})
+    ```
+
+2.  Add a dependency to the BungeeTabListPlus API to your maven project.
+    ```
+    <dependency>
+        <groupId>codecrafter47.bungeetablistplus</groupId>
+        <artifactId>bungeetablistplus-sponge-bukkit</artifactId>
+        <version>2.5.0</version>
+        <scope>provided</scope>
+    </dependency>
+    ```
+
+3.  Create a class for your custom variable
+    ```
+    import codecrafter47.bungeetablistplus.api.sponge.Variable;
+
+    public class TestVariable extends Variable {
+        public TestVariable() {
+            // name of the variable without { }
+            super("test");
+        }
+
+        @Override
+        public String getReplacement(Player player) {
+            // return the replacement for the variable
+            return ...;
+        }
+    }
+    ```
+
+4.  Register your placeholder. You should do this during the POST_INITIALIZATION phase or later.
+    ```
+    BungeeTabListPlusSpongeAPI.registerVariable(this, new TestVariable());
+    ```
