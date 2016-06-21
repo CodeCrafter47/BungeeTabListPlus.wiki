@@ -33,6 +33,7 @@ Variable | Description
 `{totalXP}` | total xp of the player
 `{playerPoints}` | points from the PlayerPoints plugin
 `{tps}` | tps of the server
+`{tps:<server>}` | tps of a specific server, only works if a player is connected to that server
 `{world}` | name of the world the player is in
 `{level}` | exp level
 `{team}` | the scoreboard team the player is part of
