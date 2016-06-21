@@ -11,6 +11,8 @@ Variable | Description
 `{bungeeperms_prefix}` | will be replaced by the prefix from BungeePerms
 `{bungeeperms_suffix}` | will be replaced by the suffix from BungeePerms
 `{bungeeperms_group}` | will be replaced by the group from BungeePerms
+`{bungeeperms_primary_group_prefix}` | prefix of the primary group from BungeePerms
+`{bungeeperms_player_prefix}` | prefix set for the player
 `{clientVersion}` | Minecraft version the player uses
 `{config_prefix}` | will be replaced by the prefix from the config
 `{prefixColor}` | will be replaced by the two first characters of the prefix assuming this is a colour code.
@@ -53,6 +55,8 @@ Variable | Description
 `{vault_prefix}` | will be replaced by the prefix from Vault
 `{vault_suffix}` | will be replaced by the suffix from Vault
 `{vault_group}` | will be replaced by the group from Vault
+`{vault_primary_group_prefix}` | primary group prefix from Vault
+`{vault_player_prefix}` | player prefix from vault
 `{currency}` | currency name singular
 `{currencyPl}` | currency name plural
 `{playerPoints}` | playerpoints support
