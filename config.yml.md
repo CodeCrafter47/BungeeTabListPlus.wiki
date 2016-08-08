@@ -116,12 +116,5 @@ config.yml is the main configuration of the plugin
   ```
   Players which you which to be permanently hidden from the tab list. You can also use uuids here. Note that players with the `bungeetablistplus.seevanished` permission will still see these hidden players in their tab list.
 
-* `autoExcludeServers: false`
-
-  When setting this to true BungeeTabListPlus attempts to automatically detect servers which have a modified tablist. Players on these servers will not see the tablist provided by this plugin and instead see the tablist provided by bukkit/spigot. This is set to false by default since it could be accidentally triggered by other tablist-modifying plugins like essentials nicknames / prefixes. You should only change this if you know what you are doing.
-
-  **Important:** This feature only works for 1.7 and older minecraft clients.
-  **Important:** This feature is not available on 1.8 protocol-builds of BungeeCord.
-
 * `time-zone: Europe/Berlin`
   This is the time zone to use for the {time} variable. It can be full name like `America/Los_Angeles` or a custom id like `GMT+8`.
