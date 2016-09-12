@@ -59,7 +59,9 @@ Some global options can be configured in config.yml. Here's a list of all option
 
   If this is set to true and the plugin encounters an issue a bug report is sent automatically.
   
-* ```
+* **Server alias**
+  
+  ```
   serverAlias:
     server1: Spawn
     server2: Creative
@@ -71,7 +73,9 @@ Some global options can be configured in config.yml. Here's a list of all option
   
   **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
 
-* ``` 
+* **World alias**
+  
+  ``` 
   worldAlias:
     spawn:world: PvP
     spawn:hub: Spawn
@@ -81,7 +85,9 @@ Some global options can be configured in config.yml. Here's a list of all option
   
   **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
 
-* ```
+* **Server prefixes**
+  
+  ```
   serverPrefixes:
     SkyBlock: '&8(&dS&8)'
     Minigames: '&8(&bM&8)'
@@ -90,7 +96,9 @@ Some global options can be configured in config.yml. Here's a list of all option
   
   **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
 
-* ``` 
+* **Prefixes**
+  
+  ``` 
   prefixes:
     default: ''
     vip: '&b[VIP]'
@@ -115,7 +123,9 @@ Some global options can be configured in config.yml. Here's a list of all option
   
   **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
 
-* ```
+* **Fake players**
+  
+  ```
   fakePlayers:
   - Herobrine
   - Notch
@@ -127,14 +137,18 @@ Some global options can be configured in config.yml. Here's a list of all option
     fakePlayers: []
     ```
 
-* ```
+* **Excluded servers**
+  
+  ```
   excludeServers:
   - server2
   - server7
   ```
   You can list some servers here which you want to use their own (the Bukkit side) tablist. I recommend not to list any of your servers here if you don't know what you are doing. All players which are on one of the servers listed here will not see the tab list provided by this plugin and will instead see the local tablist of the server they are on.
 
-* ```
+* **Hidden servers**
+  
+  ```
   hiddenServers:
   - server3
   - server9
@@ -143,7 +157,9 @@ Some global options can be configured in config.yml. Here's a list of all option
 
   Note that this is different from excludeServers above. This hides all players on the hidden servers from appearing on the tablist, whereas excluded servers' players are still on the BungeeTabListPlus tablist, but they do not see the global tab list
 
-* ```
+* **Hidden players**
+  
+  ```
   hiddenPlayers:
   - CodeCrafter47
   - d9935dff-9702-404b-9d44-8efd35b0928d
@@ -153,7 +169,9 @@ Some global options can be configured in config.yml. Here's a list of all option
 * `time-zone: Europe/Berlin`
   This is the time zone to use for the {time} variable. It can be full name like `America/Los_Angeles` or a custom id like `GMT+8`.
 
-* ```yaml
+* **Custom placeholders**
+  
+  ```yaml
   customPlaceholders:
     ...
   ```
