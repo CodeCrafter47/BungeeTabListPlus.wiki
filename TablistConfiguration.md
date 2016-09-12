@@ -39,7 +39,9 @@ These options are available in every config file.
   
   If you set this to false you can ignore the four options below.
 
-* ```
+* **Header**
+  
+  ```
   header:
   - ''
   - '&bW'
@@ -69,7 +71,9 @@ These options are available in every config file.
 
   The interval in seconds after which the header animation is updated.
 
-* ```
+* **Footer**
+  
+  ```
   footer:
   - "&eWebsite: &4www.example.com\n&eTeamspeak: &4ts3.example.com"
   ```
@@ -80,13 +84,17 @@ These options are available in every config file.
 
   The interval in seconds after which the footer animation is updated.
 
-* ```yaml
+* **Custom placeholders**
+  
+  ```yaml
   customPlaceholders:
     ...
   ```
   See [Custom Placeholders](CustomPlaceholders).
 
-* ```yaml
+* **Player sets**
+  
+  ```yaml
   playerSets:
     global:
       filter: "true"
@@ -140,7 +148,9 @@ These options are available in every config file.
 
   This option is used to set the ping for all slots which are not used by any of the components configured below.
 
-* ```yaml
+* **Components**
+  
+  ```yaml
   components: <List of components>
   ```
   
