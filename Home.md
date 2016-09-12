@@ -1,15 +1,17 @@
 Welcome to the BungeeTabListPlus wiki!
 
-##### General
+##### Index
 * [Installing the plugin](Installation)
-* [config.yml](config.yml)
-* [Example configs](Config example)
-* [Advanced configuration](Advanced Configuration)
-* [List of all variables](variables)
-* [colored names, prefixes and nicknames](coloredplayernames)
-* [For developers](Developers)
-
-##### Howto
-* [Howto: change the number of slots in the tablist](https://github.com/CodeCrafter47/BungeeTabListPlus/wiki/Howto:-change-the-number-of-slots-in-the-tablist)
-* [Howto: creating a special tablist for VIP's](https://github.com/CodeCrafter47/BungeeTabListPlus/wiki/Howto:-creating-a-different-tablist-for-VIP%27s)
+* [Updating from a version before 2.6.0](Updating)
+* [Global configuration options (config.yml)](GlobalConfiguration)
+* [Tab list configuration](TablistConfiguration)
+  * [Player sets](PlayerSets)
+  * [List of all Components](Components)
+  * [Expression syntax](Expressions)
+  * [Sorting players](PlayerOrder)
+  * [List of all Placeholders](Placeholders)
+  * [Custom placeholders](CustomPlaceholders)
+* [Configuration examples](Examples)
 * [Integrating with PermissionsEx](PermissionsEx)
+* [Commands and permissions](Commands)
+* [Developer API](Developers)
