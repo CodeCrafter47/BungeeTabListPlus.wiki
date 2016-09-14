@@ -323,3 +323,18 @@ The `{color}` Placeholder
 -------------------------
 
 The color placeholder was replaced with a random color that changed every second. You can repalce it using an [Animated Component](Components).
+
+The `{players:<server>}` Placeholder
+------------------------------------
+
+To display a player count you need to create a player set that contains the players you want to count.
+
+Example:
+```yaml
+playerSets:
+  ...
+  lobby:
+    filter: |-
+      ${player server} == "lobby"
+```
+Then you can use the `${playerset:lobby size}` placeholder.
