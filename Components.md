@@ -117,6 +117,8 @@ The following components are available:
    playerSet: <String>
    playerOrder: <String>
    serverHeader: <List of Components>
+   serverFooter: <List of Components>
+   serverSeparator: <List of Components>
    includeEmptyServers: <Boolean>
    playerComponent: <Component or list of components>
    morePlayersComponent: <Component or list of components>
@@ -137,10 +139,6 @@ The following components are available:
    includeEmptyServers: false
    playerComponent: {text: "${player name}", icon: "${player skin}", ping: "${player ping}"}
    morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
-   minSizePerServer: 3
-   maxSizePerServer: 18
-   minSize: 6
-   maxSize: 48
    ```
    
    This component adds players to the tab list grouping them by server as seen in the default config.
@@ -149,7 +147,9 @@ The following components are available:
    | ------ | ----------- |
    | `playerSet` | Selects which players will be added to the tab list. |
    | `playerOrder` | Determines the order of the players in the tab list. [More info](PlayerOrder)
-   | `serverHeader` | This component groups players by the server they are connected to. The server header will appear once for each server above the players playing on that server. |
+   | `serverHeader` | The server header will appear once for each server above the players playing on that server. |
+   | `serverFooter` | Optional: The server footer will appear once for each server below the players playing on that server. |
+   | `serverSeparator` | Optional: The server separator will appear between each two servers. |
    | `includeEmptyServers` | Whether empty servers will show up too. |
    | `playerComponent` | Determines how a player will be presented in the tab list. Usually you will want to set this to `{text: "${player name}", icon: "${player skin}", ping: "${player ping}"}`, eventually adding a prefix. This can be set to a list of basic components to use more than one slot per player. |
    | `morePlayersComponent` | This will be shown if there are more players than there is space in the tab list (or more players than `max-size`) |
