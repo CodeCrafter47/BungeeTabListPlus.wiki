@@ -3,7 +3,7 @@
 ![](images/default-config.gif)
 
 ```yaml
-showTo: "true"
+showTo: "all"
 
 priority: 21
 
@@ -149,7 +149,7 @@ components:
 ![](images/one-server-per-column.gif)
 
 ```yaml
-showTo: "true"
+showTo: "all"
 
 priority: 22
 
@@ -260,7 +260,7 @@ components:
 ![](images/dynamic-size-config.png)
 
 ```yaml
-showTo: "true"
+showTo: "all"
 priority: 100
 
 type: DYNAMIC_SIZE
@@ -392,7 +392,7 @@ components:
 ![](images/multiple-columns-config.png)
 
 ```yaml
-showTo: "true"
+showTo: "all"
 
 priority: 200
 
@@ -471,7 +471,7 @@ components:
 ![](images/currentserver.png)
 
 ```yaml
-showTo: "true"
+showTo: "all"
 
 priority: 10
 
@@ -578,7 +578,7 @@ components:
 ![](images/separate-admin-list-config.png)
 
 ```yaml
-showTo: "true"
+showTo: "all"
 priority: 10
 
 type: FIXED_SIZE
