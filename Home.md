@@ -13,5 +13,6 @@ Welcome to the BungeeTabListPlus wiki!
   * [Custom placeholders](CustomPlaceholders)
 * [Configuration examples](Examples)
 * [Integrating with PermissionsEx](PermissionsEx)
+* [Using PlaceholderAPI placeholders](PlaceholderAPI)
 * [Commands and permissions](Commands)
 * [Developer API](Developers)
