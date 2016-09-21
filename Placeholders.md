@@ -8,6 +8,7 @@ Each player related placeholder comes in two versions: One for the player viewin
 | `${viewer name}` | `${player name}`
 | `${viewer ping}` | `${player ping}`
 | `${viewer skin}` | `${player skin}`
+| `${viewer bungeecord_primary_group}` | `${player bungeecord_primary_group}`
 | `${viewer bungeeperms_display}` | `${player bungeeperms_display}`
 | `${viewer bungeeperms_prefix}` | `${player bungeeperms_prefix}`
 | `${viewer bungeeperms_suffix}` | `${player bungeeperms_suffix}`
