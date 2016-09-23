@@ -83,6 +83,7 @@ The following components are available:
    playerOrder: <String>
    playerComponent: <Component or list of components>
    morePlayersComponent: <Component or list of components>
+   fillSlotsVertical: <true/false>
    minSize: <Number>
    maxSize: <Number>
    ```
@@ -107,6 +108,7 @@ The following components are available:
    | `playerOrder` | Determines the order of the players in the tab list. [More info](PlayerOrder)
    | `playerComponent` | Determines how a player will be presented in the tab list. Usually you will want to set this to `{text: "${player name}", icon: "${player skin}", ping: "${player ping}"}`, eventually adding a prefix. This can be set to a list of basic components to use more than one slot per player. |
    | `morePlayersComponent` | This will be shown if there are more players than there is space in the tab list (or more players than `max-size`) |
+   | `fillSlotsVertical` | Optional: If set to true the tab list slots are filled top-to-bottom first instead of left-to-right. |
    | `minSize` | Optional: Minimum slots this component should use |
    | `maxSize` | Optional: Maximum slots this component should use |
 
