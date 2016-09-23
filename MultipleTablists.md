@@ -92,3 +92,4 @@ components:
         playerComponent: "${player name}"
         morePlayersComponent: {text: "... and ${other_count} others", icon: "default/players.png", ping: 0}
 ```
+![](images/factions-config.gif)
