@@ -65,6 +65,10 @@ If BungeeTabListPlus_BukkitBridge.jar is installed on the Bukkit server it provi
     BungeeTabListPlusBukkitAPI.registerVariable(this, new TestVariable());
     ```
 
+5. Use you variable:
+   
+   Assuming you've registered a variable called `my_variable` then you can use `${viewer my_variable}` and `${player my_variable}` in your config.
+
 Bungee side API
 ===============
 
@@ -309,3 +313,7 @@ If BungeeTabListPlus_SpongeBridge.jar is installed on your Sponge server it prov
     ```
     BungeeTabListPlusSpongeAPI.registerVariable(this, new TestVariable());
     ```
+
+5. Use you variable:
+   
+   Assuming you've registered a variable called `my_variable` then you can use `${viewer my_variable}` and `${player my_variable}` in your config.
