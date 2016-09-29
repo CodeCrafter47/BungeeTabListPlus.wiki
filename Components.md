@@ -118,6 +118,7 @@ The following components are available:
    !players_by_server
    playerSet: <String>
    playerOrder: <String>
+   serverOrder: <String>
    serverHeader: <List of Components>
    serverFooter: <List of Components>
    serverSeparator: <List of Components>
@@ -136,6 +137,7 @@ The following components are available:
    !players_by_server
    playerSet: global
    playerOrder: "vaultGroupInfo,alphabetically"
+   serverOrder: "playercount,alphabetically"
    serverHeader:
    - {text: "&e&n${server}&f&o (${server_player_count}):", icon: "colors/yellow.png", ping: 0}
    includeEmptyServers: false
@@ -149,6 +151,7 @@ The following components are available:
    | ------ | ----------- |
    | `playerSet` | Selects which players will be added to the tab list. |
    | `playerOrder` | Determines the order of the players in the tab list. [More info](PlayerOrder)
+   | `serverOrder` | Determines the order of the servers. Available options are `alphabetically`, `playercount` and `online`. These can be chained by separating the with a comma, just the way it works with _playerOrder_.
    | `serverHeader` | The server header will appear once for each server above the players playing on that server. |
    | `serverFooter` | Optional: The server footer will appear once for each server below the players playing on that server. |
    | `serverSeparator` | Optional: The server separator will appear between each two servers. |
