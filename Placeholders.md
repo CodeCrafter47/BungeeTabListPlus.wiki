@@ -59,6 +59,8 @@ Each player related placeholder comes in two versions: One for the player viewin
 | `${viewer session_duration_seconds}` | `${viewer session_duration_seconds}` |
 | `${viewer essentials_afk}` | `${viewer essentials_afk}` |
 | `${viewer is_hidden}` | `${player is_hidden}` |
+| `${viewer bungeecord_display_name}` | `${player bungeecord_display_name}` |
+| `${viewer gamemode}` | `${player gamemode}` |
 
 Server bound placeholders
 -------------------------
