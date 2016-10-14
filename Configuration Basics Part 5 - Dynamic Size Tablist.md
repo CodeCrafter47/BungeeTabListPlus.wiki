@@ -54,3 +54,7 @@ The `playerOrder` option is used to configure the order of the players.
 The `playerComponent` controls the format of the player slot. Add prefixes as 
  you like. Note when using [Placeholders](Placeholders) that you should use the 
  `player` variant of the placeholder.
+
+--------------------------------------------------------------------------------
+
+Next: [Configuration Basics Part 6 - Fized Size Tablist Indroduction](Configuration Basics Part 6 - Fized Size Tablist Indroduction)
