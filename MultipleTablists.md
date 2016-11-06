@@ -34,7 +34,7 @@ playerSets:
   # Online players in your faction
   faction:
     filter: |-
-      ${player faction} == ${viewer faction}
+      ${player faction_name} == ${viewer faction_name}
 
 components:
 - !table
@@ -70,7 +70,7 @@ components:
     2: # 3rd column
     - !conditional # In the third column there is different content depending on whether the player is member of a faction or not.
       condition: |-
-        ${viewer faction} == ""
+        ${viewer faction_name} == ""
       true: # Not in a faction
       - {text: "&6Faction list", icon: "colors/gold.png", alignment: CENTER} # 1st row
       -
@@ -84,7 +84,7 @@ components:
       - {text: "Not in a Faction", alignment: CENTER} # 10th row
       - {text: "Join one!", alignment: CENTER} # 11th row
       false: # Member of a faction
-      - {text: "&6Faction &f${viewer faction}", icon: "colors/gold.png", alignment: CENTER} # 1st row
+      - {text: "&6Faction &f${viewer faction_name}", icon: "colors/gold.png", alignment: CENTER} # 1st row
       - {text: "&f${playerset:faction size} of ${viewer faction_member_count} &6Online", icon: "colors/gold.png", alignment: CENTER} # 2nd row
       - # 3rd row
       - !players # We use the remaining row to display the players in the players faction
