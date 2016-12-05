@@ -42,13 +42,13 @@ customPlaceholders:
   afk_tag:
     !conditional
     parameters: 1
-    condition: ${player essentials_afk}
+    condition: ${%0 essentials_afk}
     true: '&7 | away'
     false: ''
   custom_prefix:
     !switch
     parameters: 1
-    expression: ${player vault_primary_group}
+    expression: ${%0 vault_primary_group}
     replacements:
       "admin": "&c[A]&f"
       "mod": "&b[M]&f"
