@@ -27,6 +27,7 @@ The `,` operator can be used to chain as many different comparison rules as you 
 | ------------------------ |------------------------------------------------------------------------------------------- |
 | `vaultGroupInfo`         | will fill in players with higher ranks first, using info from Vault                        |
 | `vaultGroupInfoReversed` | use this in case the above sorts the players the wrong way, using info from Vault          |
+| `vaultPrefix`            | sorts players by their prefix alphabetically                                               |
 | `bungeePermsGroupInfo`   | will fill in players with higher ranks first, using info from BungeePerms                  |
 | `bungeePermsGroupInfoReversed` | use this in case the above sorts the players the wrong way, using info from BungeePerms |
 | `bungeeCordGroups`       | will fill in players with higher ranks first, using info from BungeeCords config.yml       |
@@ -42,3 +43,5 @@ The `,` operator can be used to chain as many different comparison rules as you 
 | `serverAlphabetically`   | players by the name of the server they are playing on alphabetically                       |
 | `playerServerFirst`      | players which are in the same server as the player who sees the tablist appear at the top  |
 | `AFKLast`                | players which are afk appear at the end                                                    |
+| `connectedFirst`         | players displayed in the order they joined the server                                      |
+| `connectedLast`          | same as the above, but the player who joined last is displayed first                       |

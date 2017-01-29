@@ -75,7 +75,7 @@ components:
   - {text: "", icon: "colors/dark_gray.png", ping: 1000}
   - {text: "", icon: "colors/dark_gray.png", ping: 1000}
   - {text: "&e&n${server}&f&o (${server_player_count}):", icon: "colors/yellow.png", ping: 0}
-  includeEmptyServers: true
+  showServers: ALL
   playerComponent: {text: "${player name}${afk_tag}", icon: "${player skin}", ping: "${player ping}"}
   morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
 # We want to components below to be at the very bottom of the tab list

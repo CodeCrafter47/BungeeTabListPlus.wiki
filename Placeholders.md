@@ -14,6 +14,10 @@ Each player related placeholder comes in two versions: One for the player viewin
 | `${viewer bungeeperms_suffix}` | `${player bungeeperms_suffix}`
 | `${viewer bungeeperms_user_prefix}` | `${player bungeeperms_user_prefix}`
 | `${viewer client_version}` | `${player client_version}`
+| `${viewer bungeeonlinetime_hours}` | `${player bungeeonlinetime_hours}` |
+| `${viewer bungeeonlinetime_minutes}` | `${player bungeeonlinetime_minutes}` |
+| `${viewer bungeeonlinetime_seconds}` | `${player bungeeonlinetime_seconds}` |
+| `${viewer redisbungee_server_id}` | `${player redisbungee_server_id}` |
 | `${viewer display_name}` | `${player display_name}`
 | `${viewer essentials_afk}` | `${viewer essentials_afk}` |
 | `${viewer faction_at_current_location}` | `${player faction_at_current_location}`
@@ -52,6 +56,7 @@ Each player related placeholder comes in two versions: One for the player viewin
 | `${viewer total_xp}` | `${player total_xp}`
 | `${viewer uuid}` | `${player uuid}`
 | `${viewer vault_balance}` | `${player vault_balance}`
+| `${viewer vault_balance2}` | `${player vault_balance2}`
 | `${viewer vault_currency}` | `${player vault_currency}`
 | `${viewer vault_currency_plural}` | `${player vault_currency_plural}`
 | `${viewer vault_primary_group}` | `${player vault_primary_group}`
@@ -61,6 +66,9 @@ Each player related placeholder comes in two versions: One for the player viewin
 | `${viewer vault_suffix}` | `${player vault_suffix}`
 | `${viewer world}` | `${player world}`
 | `${viewer xp}` | `${player xp}`
+| `${viewer askyblock_island_level}` | `${player askyblock_island_level}` |
+| `${viewer askyblock_island_name}` | `${player askyblock_island_name}` |
+| `${viewer askyblock_team_leader}` | `${player askyblock_team_leader}` |
 
 Server bound placeholders
 -------------------------

@@ -119,12 +119,15 @@ The following components are available:
    playerSet: <String>
    playerOrder: <String>
    serverOrder: <String>
+   customServerOrder: <List of servers>
    serverHeader: <List of Components>
    serverFooter: <List of Components>
    serverSeparator: <List of Components>
    includeEmptyServers: <Boolean>
+   showServers: <ALL, ONLINE, NON_EMPTY>
    playerComponent: <Component or list of components>
    morePlayersComponent: <Component or list of components>
+   fillSlotsVertical: <true/false>
    minSizePerServer: <Number>
    maxSizePerServer: <Number>
    minSize: <Number>
@@ -140,7 +143,7 @@ The following components are available:
    serverOrder: "playercount,alphabetically"
    serverHeader:
    - {text: "&e&n${server}&f&o (${server_player_count}):", icon: "colors/yellow.png", ping: 0}
-   includeEmptyServers: false
+   showServers: NON_EMPTY
    playerComponent: {text: "${player name}", icon: "${player skin}", ping: "${player ping}"}
    morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
    ```
@@ -151,17 +154,27 @@ The following components are available:
    | ------ | ----------- |
    | `playerSet` | Selects which players will be added to the tab list. |
    | `playerOrder` | Determines the order of the players in the tab list. [More info](PlayerOrder)
-   | `serverOrder` | Determines the order of the servers. Available options are `alphabetically`, `playercount` and `online`. These can be chained by separating the with a comma, just the way it works with _playerOrder_.
+   | `serverOrder` | Determines the order of the servers. Available options are `alphabetically`, `playercount`, `online` and `custom`. These can be chained by separating the with a comma, just the way it works with _playerOrder_.
    | `serverHeader` | The server header will appear once for each server above the players playing on that server. |
    | `serverFooter` | Optional: The server footer will appear once for each server below the players playing on that server. |
    | `serverSeparator` | Optional: The server separator will appear between each two servers. |
-   | `includeEmptyServers` | Whether empty servers will show up too. |
+   | `includeEmptyServers` | Whether empty servers will show up too. **This option has been superseeded by `showServers`** |
    | `playerComponent` | Determines how a player will be presented in the tab list. Usually you will want to set this to `{text: "${player name}", icon: "${player skin}", ping: "${player ping}"}`, eventually adding a prefix. This can be set to a list of basic components to use more than one slot per player. |
    | `morePlayersComponent` | This will be shown if there are more players than there is space in the tab list (or more players than `max-size`) |
+   | `fillSlotsVertical` | Optional: If set to true the tab list slots are filled top-to-bottom first instead of left-to-right. |
    | `minSizePerServer` | Optional: Minimum slots to use for a single server |
    | `maxSizePerServer` | Optional: Maximum slots to use for a single server |
    | `minSize` | Optional: Minimum slots this component should use |
    | `maxSize` | Optional: Maximum slots this component should use |
+   
+   Example on using `serverOrder: custom`:
+   ```yaml
+   !players_by_server
+   playerSet: global
+   serverOrder: custom
+   customServerOrder: [spawn, survival, creative]
+   # ...
+   ```
 
 6. **Table**
 
@@ -211,3 +224,36 @@ The following components are available:
    - !spacer {}
    - {text: "Slot at the very bottom", icon: "colors/gold.png", ping: 0}
    ```
+
+8. **Container**
+
+   ```yaml
+   !container
+   fillSlotsVertical: <true/false>
+   components: <List of Components>
+   ```
+   
+   Example:
+
+   ```yaml
+   !container
+   fillSlotsVertical: true
+   components:
+   - "Admins:"
+   - !players
+     playerSet: admin
+     playerComponent: "${player vault_prefix}${player name}${afk_tag}"
+     morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
+   -
+   - !players_by_server
+     playerSet: global
+     serverOrder: "playercount,online,alphabetically"
+     serverHeader:
+     - {text: "&e&n${server}&f&o (${server_player_count}):", icon: "colors/yellow.png", ping: 0}
+     serverSeparator:
+     -
+     playerComponent: "${player vault_prefix}${player name}${afk_tag}"
+     morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
+   ```
+   
+   Using the Container component with `fillSlotsVertical` set to `true` as shown in the example above can be used as a replacement to the `verticalMode` option in previous versions of the plugin.

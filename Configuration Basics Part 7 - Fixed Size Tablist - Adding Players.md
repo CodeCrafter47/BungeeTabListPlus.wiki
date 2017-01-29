@@ -138,7 +138,7 @@ components:
   playerSet: all_players
   serverHeader:
   - '&b&l>&3 ${server}(${server_player_count}):'
-  includeEmptyServers: false
+  showServers: NON_EMPTY
   playerComponent: "${player name}"
   morePlayersComponent: '... and ${other_count} others'
 ```
@@ -158,10 +158,15 @@ Then there's the `serverHeader` option. It is a list of custom slots displayed
  `${server}` and `${server_player_count}` can be used to display the name of the
  server and the number of players on it.
 
-The `includeEmptyServers` controls whether a server should appear on the tablist
- if there are no players on it:
+The `showServers` controls which servers should appear on the tablist:
 
-| true | false |
+| Option      | Description                          |
+| ----------- | ------------------------------------ |
+| `ALL`       | All servers are displayed            |
+| `ONLINE`    | Only running servers are displayed   |
+| `NON_EMPTY` | Only non empty servers are displayed |
+
+| NON_EMPTY | ALL |
 | ---- | ----- |
 | ![](images/players-by-server-2.png) | ![](images/players-by-server-3.png) |
 
@@ -215,7 +220,7 @@ components:
   # Add an icon to the server header
   serverHeader:
   - {text: '&b&l>&3 ${server}(${server_player_count}):', icon: 'colors/aqua.png'}
-  includeEmptyServers: false
+  showServers: NON_EMPTY
   playerComponent: "${player name}"
   morePlayersComponent: '... and ${other_count} others'
 ```
@@ -239,7 +244,7 @@ Now it still looks a bit crowded with the servers following immediately after
   -
   -
   -
-  includeEmptyServers: false
+  showServers: NON_EMPTY
   playerComponent: "${player name}"
   morePlayersComponent: '... and ${other_count} others'
 ```
@@ -258,7 +263,7 @@ The `serverSeparator` option is a list of custom slots displayed between each
   - {text: '-=-', alignment: CENTER}
   - {text: '-=-', alignment: CENTER}
   -
-  includeEmptyServers: false
+  showServers: NON_EMPTY
   playerComponent: "${player name}"
   morePlayersComponent: '... and ${other_count} others'
 ```
@@ -302,7 +307,7 @@ components:
   -
   -
   -
-  includeEmptyServers: false
+  showServers: NON_EMPTY
   playerComponent: "${player name}"
   morePlayersComponent: '... and ${other_count} others'
 ```
@@ -349,7 +354,7 @@ components:
   -
   -
   -
-  includeEmptyServers: false
+  showServers: NON_EMPTY
   playerComponent: "${player name}"
   morePlayersComponent: '... and ${other_count} others'
 # Adding four more custom slots here:
@@ -401,7 +406,7 @@ components:
   -
   -
   -
-  includeEmptyServers: false
+  showServers: NON_EMPTY
   playerComponent: "${player name}"
   morePlayersComponent: '... and ${other_count} others'
 # Adding a spacer component
