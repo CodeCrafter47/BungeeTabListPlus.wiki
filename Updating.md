@@ -1,8 +1,18 @@
-This page contains some information you might find helpful when upgrading config files from a version before 2.6.0.
+This page contains some information you might find helpful when upgrading tablist configuration files from a version before 2.6.0.
 
-As there have been lot's of changes it is recommended you first read the following wiki pages:
+In this case upgrading means you have to remove the old files and create new ones. First you need to read the following wiki pages to understand the new config format:
+
+* [Part 1: Overview](Configuration Basics Part 1 - Overview)
+* [Part 2: Tablist configuration file structure](Configuration Basics Part 2 - Tablist Configuration File)
+* [Part 3: Header and Footer](Configuration Basics Part 3 - Header and Footer)
+* [Part 4: Player sets](Configuration Basics Part 4 - Player sets)
+* [Part 5: Dynamic Size Tablist](Configuration Basics Part 5 - Dynamic Size Tablist)
+* [Part 6: Fixed Size Tablist - Introduction](Configuration Basics Part 6 - Fized Size Tablist Indroduction)
+* [Part 7: Fixed Size Tablist - Adding Players](Configuration Basics Part 7 - Fixed Size Tablist - Adding Players)
+* [Part 8: Fixed Size Tablist - The Table Component](Configuration Basics Part 8 - Fixed Size Tablist - Table)
+
+Here are some additional wiki pages that might be of interest:
 * [Example configs](Examples) _Have a look at the examples first to get a feeling for how it looks and what is possible._
-* [Tab list configuration](TablistConfiguration) _General information on the new format for the tablist.yml._
 * [List of all Components](Components) _Components are the core of the new config format._
 * [List of all Placeholders](Placeholders) _All placeholders have been changed._
 
