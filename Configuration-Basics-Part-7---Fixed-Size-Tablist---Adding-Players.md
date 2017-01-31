@@ -166,7 +166,7 @@ The `showServers` controls which servers should appear on the tablist:
 | `ONLINE`    | Only running servers are displayed   |
 | `NON_EMPTY` | Only non empty servers are displayed |
 
-| NON_EMPTY | ALL |
+| ALL | NON_EMPTY |
 | ---- | ----- |
 | ![](images/players-by-server-2.png) | ![](images/players-by-server-3.png) |
 
