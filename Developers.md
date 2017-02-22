@@ -5,7 +5,7 @@ To get easy access to the required dependencies you should add my maven reposito
 ```
 <repository>
     <id>codecrafter47-repo</id>
-    <url>http://nexus.codecrafter47.dyndns.eu/content/repositories/public/</url>
+    <url>http://nexus.codecrafter47.de/content/repositories/public/</url>
 </repository>
 ```
 
@@ -37,7 +37,7 @@ If BungeeTabListPlus_BukkitBridge.jar is installed on the Bukkit server it provi
     <dependency>
         <groupId>codecrafter47.bungeetablistplus</groupId>
         <artifactId>bungeetablistplus-api-bukkit</artifactId>
-        <version>2.4.3</version>
+        <version>2.7.0</version>
         <scope>provided</scope>
     </dependency>
     ```
@@ -65,9 +65,9 @@ If BungeeTabListPlus_BukkitBridge.jar is installed on the Bukkit server it provi
     BungeeTabListPlusBukkitAPI.registerVariable(this, new TestVariable());
     ```
 
-5. Use you variable:
+5.  Use your variable:
    
-   Assuming you've registered a variable called `my_variable` then you can use `${viewer my_variable}` and `${player my_variable}` in your config.
+    Assuming you've registered a variable called `my_variable` then you can use `${viewer my_variable}` and `${player my_variable}` in your config.
 
 Bungee side API
 ===============
@@ -91,7 +91,7 @@ Add a dependency to the BungeeTabListPlus API to your maven project.
 <dependency>
     <groupId>codecrafter47.bungeetablistplus</groupId>
     <artifactId>bungeetablistplus-api-bungee</artifactId>
-    <version>2.6.0</version>
+    <version>2.7.0</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -99,37 +99,32 @@ Add a dependency to the BungeeTabListPlus API to your maven project.
 Adding custom placeholders
 --------------------------
 
-1.  Create a class that extends PlaceholderProvider. This example registers a {gamemode} placeholder. A single PlaceholderProvider can register multiple Variables.
-    ```
-    import codecrafter47.bungeetablistplus.api.bungee.placeholder.PlaceholderProvider;
-
-    public class MyPlaceholderProvider extends PlaceholderProvider {
-        @Override
-        public void setup() {
-            bind("gamemode").to(context -> getGamemodeName(context.getPlayer().getGamemode()));
+1.  Create a class for your custom variable
+    ```java
+    import codecrafter47.bungeetablistplus.api.bungee.Variable;
+    import net.md_5.bungee.api.connection.ProxiedPlayer;
+    
+    public class MyVariable extends Variable {
+    
+        public MyVariable() {
+            super("my_variable");
         }
-
-        private String getGamemodeName(int gamemode) {
-            switch (gamemode){
-                case 0:
-                    return "survival";
-                case 1:
-                    return "creative";
-                case 2:
-                    return "adventure";
-                case 3:
-                    return "spectator";
-                default:
-                    return "unknown";
-            }
+    
+        @Override
+        public String getReplacement(ProxiedPlayer player) {
+            return null;
         }
     }
     ```
 
-2.  Register your PlaceholderProvider in onEnable.
+2.  Register your variable in onEnable
+    ```java
+    BungeeTabListPlusAPI.registerVariable(this, new MyVariable());
     ```
-    BungeeTabListPlusAPI.registerPlaceholderProvider(new MyPlaceholderProvider());
-    ```
+
+3.  Use your variable:
+   
+    Assuming you've registered a variable called `my_variable` then you can use `${viewer my_variable}` and `${player my_variable}` in your config.
 
 Creating a custom tab list
 --------------------------
@@ -286,7 +281,7 @@ If BungeeTabListPlus_SpongeBridge.jar is installed on your Sponge server it prov
     <dependency>
         <groupId>codecrafter47.bungeetablistplus</groupId>
         <artifactId>bungeetablistplus-sponge-bukkit</artifactId>
-        <version>2.5.0</version>
+        <version>2.7.0</version>
         <scope>provided</scope>
     </dependency>
     ```
@@ -314,6 +309,6 @@ If BungeeTabListPlus_SpongeBridge.jar is installed on your Sponge server it prov
     BungeeTabListPlusSpongeAPI.registerVariable(this, new TestVariable());
     ```
 
-5. Use you variable:
+5.  Use your variable:
    
-   Assuming you've registered a variable called `my_variable` then you can use `${viewer my_variable}` and `${player my_variable}` in your config.
+    Assuming you've registered a variable called `my_variable` then you can use `${viewer my_variable}` and `${player my_variable}` in your config.
