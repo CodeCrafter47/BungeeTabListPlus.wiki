@@ -34,21 +34,48 @@ them in the provided order before you start configuring the plugin.
 These pages cover some more advanced topics. You can read them in any order.
 
 * [Integrating with PermissionsEx](PermissionsEx)
+
+  Display the prefix and suffix from PermissionsEx in the tab list and sort players by their permissions group.
+
 * [Using PlaceholderAPI placeholders](PlaceholderAPI)
-* [Global configuration options (config.yml)](GlobalConfiguration)
-* [List of all Components](Components)
+
+  Get access to over 1000 additional placeholders using PlaceholderAPI.
+
 * [Sorting players](PlayerOrder)
-* [List of all Placeholders](Placeholders)
+
+  Players can be ordered by many different criteria. They can be sorted alphabetically, by rank or by server just to name a few options.
+
 * [Custom placeholders](CustomPlaceholders)
-* [Expression syntax](Expressions)
+
+  Custom Placeholders are a powerful mechanism to customize the tab list even further.
+
 * [Multiple Tablists](MultipleTablists)
+
+  You can have different tab lists for specific servers, players, ranks, Minecraft versions, etc.
 
 --------------------------------------------------------------------------------
 
 ### Special pages
 
 * [Configuration examples](Examples)
-* [Updating from a version before 2.6.0](Updating)
+
+  Some nice examples of what can be done. You can use these as a starting point to create your own tab list config.
+
+* [List of all Placeholders](Placeholders)
+
+  List of all built-in placeholders.
+
+* [Global configuration options (config.yml)](GlobalConfiguration)
+
+  Detailed explanation of all the options in `config.yml`, just in case you need to edit something in there.
+
+* [List of all Components](Components)
+  
+  List of all Components and respective options.
+  
+* [Expression syntax](Expressions)
+
+  Very technical description of the expression syntax.
 
 --------------------------------------------------------------------------------
 
