@@ -57,4 +57,4 @@ The `playerComponent` controls the format of the player slot. Add prefixes as
 
 --------------------------------------------------------------------------------
 
-Next: [Configuration Basics Part 6 - Fixed Size Tablist Introduction](Configuration Basics Part 6 - Fized Size Tablist Indroduction)
+Next: [Configuration Basics Part 6 - Fixed Size Tablist Introduction](Configuration Basics Part 6 - Fixed Size Tablist Introduction)
