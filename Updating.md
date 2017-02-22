@@ -7,7 +7,7 @@ In this case upgrading means you have to remove the old files and create new one
 * [Part 3: Header and Footer](Configuration Basics Part 3 - Header and Footer)
 * [Part 4: Player sets](Configuration Basics Part 4 - Player sets)
 * [Part 5: Dynamic Size Tablist](Configuration Basics Part 5 - Dynamic Size Tablist)
-* [Part 6: Fixed Size Tablist - Introduction](Configuration Basics Part 6 - Fized Size Tablist Indroduction)
+* [Part 6: Fixed Size Tablist - Introduction](Configuration Basics Part 6 - Fixed Size Tablist Introduction)
 * [Part 7: Fixed Size Tablist - Adding Players](Configuration Basics Part 7 - Fixed Size Tablist - Adding Players)
 * [Part 8: Fixed Size Tablist - The Table Component](Configuration Basics Part 8 - Fixed Size Tablist - Table)
 
