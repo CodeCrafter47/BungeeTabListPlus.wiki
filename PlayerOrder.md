@@ -45,3 +45,5 @@ The `,` operator can be used to chain as many different comparison rules as you 
 | `AFKLast`                | players which are afk appear at the end                                                    |
 | `connectedFirst`         | players displayed in the order they joined the server                                      |
 | `connectedLast`          | same as the above, but the player who joined last is displayed first                       |
+| `LuckPermsGroupInfo`     | Players ordered by ranks from LuckPerms. |
+| `LuckPermsGroupInfoReversed` | Players ordered by ranks from LuckPerms. Order is reversed |

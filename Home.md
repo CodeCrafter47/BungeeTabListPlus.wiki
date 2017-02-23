@@ -53,6 +53,12 @@ These pages cover some more advanced topics. You can read them in any order.
 
   You can have different tab lists for specific servers, players, ranks, Minecraft versions, etc.
 
+* [The `DYNAMIC_SIZE_FIXED_COLUMNS` tab list type](DYNAMIC_SIZE_FIXED_COLUMNS)
+
+  The `DYNAMIC_SIZE_FIXED_COLUMNS` tab list type is the third available tab list type. It is similar to the `FIXED_SIZE`
+  tab list type. It keeps the number of columns constant while automatically adjusting the number of rows to fit the content.
+  You can create custom slots and configure the content of the tab list freely, the same way it's possible when using the `FIXED_SIZE` tab list type.
+
 --------------------------------------------------------------------------------
 
 ### Special pages

@@ -69,6 +69,14 @@ Each player related placeholder comes in two versions: One for the player viewin
 | `${viewer askyblock_island_level}` | `${player askyblock_island_level}` |
 | `${viewer askyblock_island_name}` | `${player askyblock_island_name}` |
 | `${viewer askyblock_team_leader}` | `${player askyblock_team_leader}` |
+| `${viewer luckperms_prefix}` | `${player luckperms_prefix}` |
+| `${viewer luckperms_suffix}` | `${player luckperms_suffix}` |
+| `${viewer luckperms_primary_group}` | `${player luckperms_primary_group}` |
+| `${viewer paf_clans_clan_name}` | `${player paf_clans_clan_name}` |
+| `${viewer paf_clans_clan_tag}` | `${player paf_clans_clan_tag}` |
+| `${viewer paf_clans_clan_member_count}` | `${player paf_clans_clan_member_count}` |
+| `${viewer paf_clans_clan_online_member_count}` | `${player paf_clans_clan_online_member_count}` |
+| `${viewer paf_clans_is_leader}` | `${player paf_clans_is_leader}` |
 
 Server bound placeholders
 -------------------------
