@@ -203,4 +203,4 @@ components:
 
 --------------------------------------------------------------------------------
 
-Next: [Configuration Basics Part 7 - Fixed Size Tablist - Adding Players](Configuration Basics Part 7 - Fixed Size Tablist - Adding Players)
+Next: [Configuration Basics Part 7 - Fixed Size Tablist - Adding Players](Configuration-Basics-Part-7---Fixed-Size-Tablist---Adding-Players)

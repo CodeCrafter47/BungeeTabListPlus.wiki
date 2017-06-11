@@ -188,4 +188,4 @@ playerComponent: "${player name}"
 
 --------------------------------------------------------------------------------
 
-Next: [Configuration Basics Part 3 - Header and Footer](Configuration Basics Part 3 - Header and Footer)
+Next: [Configuration Basics Part 3 - Header and Footer](Configuration-Basics-Part-3---Header-and-Footer)

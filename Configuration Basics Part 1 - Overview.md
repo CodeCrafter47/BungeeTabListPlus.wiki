@@ -22,4 +22,4 @@ This page provides an overview of the available configuration files and
 
 --------------------------------------------------------------------------------
 
-Next: [Configuration Basics Part 2 - Tablist Configuration File](Configuration Basics Part 2 - Tablist Configuration File)
+Next: [Configuration Basics Part 2 - Tablist Configuration File](Configuration-Basics-Part-2---Tablist-Configuration-File)

@@ -442,4 +442,4 @@ For all possible options of the components read the
 
 --------------------------------------------------------------------------------
 
-Next: [Configuration Basics Part 8 - Fixed Size Tablist - The Table Component](Configuration Basics Part 8 - Fixed Size Tablist - Table)
+Next: [Configuration Basics Part 8 - Fixed Size Tablist - The Table Component](Configuration-Basics-Part-8---Fixed-Size-Tablist---Table)

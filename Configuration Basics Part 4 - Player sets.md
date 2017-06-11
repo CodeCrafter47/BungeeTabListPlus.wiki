@@ -92,4 +92,4 @@ playerSets:
 
 --------------------------------------------------------------------------------
 
-Next: [Configuration Basics Part 5 - Dynamic Size Tablist](Configuration Basics Part 5 - Dynamic Size Tablist)
+Next: [Configuration Basics Part 5 - Dynamic Size Tablist](Configuration-Basics-Part-5---Dynamic-Size-Tablist)

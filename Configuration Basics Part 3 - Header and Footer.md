@@ -116,4 +116,4 @@ The `headerAnimationUpdateInterval` controls after how many seconds (here 0.2)
 
 --------------------------------------------------------------------------------
 
-Next: [Configuration Basics Part 4 - Player sets](Configuration Basics Part 4 - Player sets)
+Next: [Configuration Basics Part 4 - Player sets](Configuration-Basics-Part-4---Player-sets)
