@@ -11,7 +11,7 @@ Special tab list for the Factions server
 
 # This tab list should be shown to players on the factions server.
 showTo: '${viewer server} == "factions"'
-# Priority should be higher than the on of the default tab list.
+# Priority should be higher than the one of the default tab list.
 priority: 25
 
 # No header/ footer because space in the wiki is limited ;)
