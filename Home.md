@@ -31,7 +31,15 @@ them in the provided order before you start configuring the plugin.
 
 ### Advanced Configuration
 
-These pages cover some more advanced topics. You can read them in any order.
+These pages cover some more advanced topics. You can read them in any order. It is however recommended you read the basic topics above before reading any of the advanced pages.
+
+* [Text Alignment and Cutting Off Long Text](Alignment-and-Long-Text)
+
+  Understand how text alignment works and how to cut off long text.
+
+* [Animations](Animations)
+
+  Learn how to animate text in slots.
 
 * [Integrating with PermissionsEx](PermissionsEx)
 

@@ -9,7 +9,7 @@ The following components are available:
    The basic component represents the content of one slot in the tab list. The `icon` option can be set to either a 
     player name, a player uuid or the name of an image file located in the `BungeeTabListPlus/heads` folder.
    
-   The basic component also has an option for text alignment:
+   The basic component also has an option for text alignment which can be set to `LEFT`, `CENTER` or `RIGHT`:
 
    ```yaml
    {text: "Centered text", icon: "image.png", ping: 0, alignment: CENTER}
@@ -19,6 +19,11 @@ The following components are available:
    
    ```yaml
    {text: "At the right", icon: "image.png", ping: 0, alignment: RIGHT}
+   ```
+   
+   Another option is the `longText` option. It allows specifying what happens if the text is too long to fit the slot. It can be set to `DISPLAY_ALL`, `CROP`, `CROP_2DOTS` or `CROP_3DOTS`. The default is `DISPLAY_ALL` which will display the text anyway. The other options cut off part of the text to make it fit an will eventually append 2 or 3 dots depending on which option you chose. Here's an example:
+   ```yaml
+   {text: "${player vault_prefix}${player name}", longText: CROP_2DOTS}
    ```
    
 2. **Animated Component**
@@ -125,6 +130,7 @@ The following components are available:
    serverSeparator: <List of Components>
    includeEmptyServers: <Boolean>
    showServers: <ALL, ONLINE, NON_EMPTY>
+   hiddenServers: <List of servers>
    playerComponent: <Component or list of components>
    morePlayersComponent: <Component or list of components>
    fillSlotsVertical: <true/false>
@@ -155,10 +161,13 @@ The following components are available:
    | `playerSet` | Selects which players will be added to the tab list. |
    | `playerOrder` | Determines the order of the players in the tab list. [More info](PlayerOrder)
    | `serverOrder` | Determines the order of the servers. Available options are `alphabetically`, `playercount`, `online` and `custom`. These can be chained by separating the with a comma, just the way it works with _playerOrder_.
+   | `customServerOrder` | Specifies the server order if you used custom for the `serverOrder` option. An example code snippet is given below. |
    | `serverHeader` | The server header will appear once for each server above the players playing on that server. |
    | `serverFooter` | Optional: The server footer will appear once for each server below the players playing on that server. |
    | `serverSeparator` | Optional: The server separator will appear between each two servers. |
    | `includeEmptyServers` | Whether empty servers will show up too. **This option has been superseeded by `showServers`** |
+   | `showServers` | Which servers to display on the tab list. Can be one of `ALL`, `ONLINE` and `NON_EMPTY`. |
+   | `hiddenServers` | Specifies servers not to display. See example below. |
    | `playerComponent` | Determines how a player will be presented in the tab list. Usually you will want to set this to `{text: "${player name}", icon: "${player skin}", ping: "${player ping}"}`, eventually adding a prefix. This can be set to a list of basic components to use more than one slot per player. |
    | `morePlayersComponent` | This will be shown if there are more players than there is space in the tab list (or more players than `max-size`) |
    | `fillSlotsVertical` | Optional: If set to true the tab list slots are filled top-to-bottom first instead of left-to-right. |
@@ -173,6 +182,15 @@ The following components are available:
    playerSet: global
    serverOrder: custom
    customServerOrder: [spawn, survival, creative]
+   # ...
+   ```
+   
+   Example on using the `hiddenServers` option:
+   ```yaml
+   !players_by_server
+   playerSet: global
+   showServers: ALL
+   hiddenServers: [hub, private]
    # ...
    ```
 
@@ -230,6 +248,8 @@ The following components are available:
    ```yaml
    !container
    fillSlotsVertical: <true/false>
+   minSize: <Number>
+   maxSize: <Number>
    components: <List of Components>
    ```
    
@@ -255,5 +275,10 @@ The following components are available:
      playerComponent: "${player vault_prefix}${player name}${afk_tag}"
      morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
    ```
-   
-   Using the Container component with `fillSlotsVertical` set to `true` as shown in the example above can be used as a replacement to the `verticalMode` option in previous versions of the plugin.
+
+   | Option | Description |
+   | ------ | ----------- |
+   | `fillSlotsVertical` | Optional: If set to true the tab list slots are filled top-to-bottom first instead of left-to-right. |
+   | `minSize` | Optional: Minimum slots this component should use |
+   | `maxSize` | Optional: Maximum slots this component should use |
+   | `components` | These components will be displayed in the tablist space of the container component. |
