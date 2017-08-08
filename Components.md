@@ -256,24 +256,25 @@ The following components are available:
    Example:
 
    ```yaml
-   !container
-   fillSlotsVertical: true
    components:
-   - "Admins:"
-   - !players
-     playerSet: admin
-     playerComponent: "${player vault_prefix}${player name}${afk_tag}"
-     morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
-   -
-   - !players_by_server
-     playerSet: global
-     serverOrder: "playercount,online,alphabetically"
-     serverHeader:
-     - {text: "&e&n${server}&f&o (${server_player_count}):", icon: "colors/yellow.png", ping: 0}
-     serverSeparator:
+   - !container
+     fillSlotsVertical: true
+     components:
+     - "Admins:"
+     - !players
+       playerSet: admin
+       playerComponent: "${player vault_prefix}${player name}${afk_tag}"
+       morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
      -
-     playerComponent: "${player vault_prefix}${player name}${afk_tag}"
-     morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
+     - !players_by_server
+       playerSet: global
+       serverOrder: "playercount,online,alphabetically"
+       serverHeader:
+       - {text: "&e&n${server}&f&o (${server_player_count}):", icon: "colors/yellow.png", ping: 0}
+       serverSeparator:
+       -
+       playerComponent: "${player vault_prefix}${player name}${afk_tag}"
+       morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
    ```
 
    | Option | Description |
