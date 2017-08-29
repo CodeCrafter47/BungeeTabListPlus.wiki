@@ -4,19 +4,19 @@ Some global options can be configured in config.yml. Here's a list of all option
 
   This is the time in seconds after which the tablist will updated to all players. You can also use values below 1, for example 0.1 will update the tablist 10 times per second. Setting this to -1 will disable periodical updates of the tablist. Default value ist 1.
   
-  **This option will be removed in a future update.** Some parts of the tab list need to be updated more often then others (especially parts of the tab list containing animations). The concept of updating the entire tab list at once comes from a time before the plugin supported animations and makes no longer sense.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
   
 * `updateOnPlayerJoinLeave: true`
 
   Whether the tablist should be updated when a player joins or leaves the network. Setting this to false can improve performance on big servers. Default is true but you might want to change this depending on your setup.
   
-  **This option will be removed in a future update.** This option doesn't have any visible effect and just bloats the config.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
   
 * `updateOnServerChange: true`
 
   Whether the tablist should be updated when a player switches the server. Setting this to false can improve performance on big servers. Default is true but you might want to change this depending on your setup.
   
-  **This option will be removed in a future update.** This option doesn't have any visible effect and just bloats the config.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
   
 * `charLimit: -1`
 
@@ -24,7 +24,7 @@ Some global options can be configured in config.yml. Here's a list of all option
 
   Color codes do not count as a character; -1 means unlimited. I recommend you don't change this.
   
-  **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
   
 * `permissionSource: AUTO`
 
@@ -39,13 +39,13 @@ Some global options can be configured in config.yml. Here's a list of all option
 
   For most use cases auto is the best option so I recommend you don't change this.
   
-  **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update. If you are using the new config format then there are separate placeholders available for each source of information.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
 
 * `showPlayersInGamemode3: true`
 
   Whether players which are in spectator mode should be shown in the tab list.
   
-  **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
   
 * `checkForUpdates: true`
 
@@ -71,7 +71,7 @@ Some global options can be configured in config.yml. Here's a list of all option
 
   If two servers have the same alias the plugin will group the together if it's configured to group players by server.
   
-  **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
 
 * **World alias**
   
@@ -83,7 +83,7 @@ Some global options can be configured in config.yml. Here's a list of all option
   ```
   Works similar to serverAlias. Alias are defined per server and world.
   
-  **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
 
 * **Server prefixes**
   
@@ -94,7 +94,7 @@ Some global options can be configured in config.yml. Here's a list of all option
   ```
   You can set per server prefixes here. The prefixes can be used by using the {serverPrefix} variable.
   
-  **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
 
 * **Prefixes**
   
@@ -108,7 +108,7 @@ Some global options can be configured in config.yml. Here's a list of all option
 
   Even if BungeePerms is installed or prefixes from a Bukkit side permission plugin is available the plugin will preferably use the prefixes defined here.
   
-  **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
 
 * `pingDelay: -1`
   This is only relevant for the {onlineState} variable which shows whether a server of your network is currently online or offline. To know whether a server is online or offline the plugin needs to periodically ping all your servers. You can choose the interval (in seconds) it does so here. To disable the feature set `pingDelay` to -1.
@@ -116,12 +116,12 @@ Some global options can be configured in config.yml. Here's a list of all option
 * `online-text: '&2 ON'`
   This is only relevant for the {onlineState} variable which shows whether a server of your network is currently online or offline. This defines the replacement for the {onlineState} variable if the server is online.
   
-  **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
 
 * `offline-text: '&c OFF'`
   This is only relevant for the {onlineState} variable which shows whether a server of your network is currently online or offline. This defines the replacement for the {onlineState} variable if the server is offline.
   
-  **This option will be removed in a future update.** This option only affects tab list configuration files using the old (pre 2.6.0) format. It will be removed when support for the old configs is removed, which will most likely be with the 2.8.0 update.
+  **This option has been removed as of BungeeTabListPlus version 2.8.0.**
 
 * **Fake players**
   
