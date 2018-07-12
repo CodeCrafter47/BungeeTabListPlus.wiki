@@ -1,7 +1,7 @@
 ### General
 
 * [Installation](Installation)
-* [Commands and Permissions](Commands)
+* [Commands and Permissions](ommands)
 * [List of Placeholders](Placeholders)
 
 ### Configuration Basics
