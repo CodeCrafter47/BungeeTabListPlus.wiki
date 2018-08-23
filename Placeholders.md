@@ -14,6 +14,8 @@ Each player related placeholder comes in two versions: One for the player viewin
 | `${viewer bungeeperms_suffix}` | `${player bungeeperms_suffix}`
 | `${viewer bungeeperms_user_prefix}` | `${player bungeeperms_user_prefix}`
 | `${viewer client_version}` | `${player client_version}`
+| `${viewer bungeeonlinetime_days}` | `${player bungeeonlinetime_days}` |
+| `${viewer bungeeonlinetime_hours_of_24}` | `${player bungeeonlinetime_hours_of_24}` |
 | `${viewer bungeeonlinetime_hours}` | `${player bungeeonlinetime_hours}` |
 | `${viewer bungeeonlinetime_minutes}` | `${player bungeeonlinetime_minutes}` |
 | `${viewer bungeeonlinetime_seconds}` | `${player bungeeonlinetime_seconds}` |
