@@ -67,6 +67,10 @@ These pages cover some more advanced topics. You can read them in any order. It 
   tab list type. It keeps the number of columns constant while automatically adjusting the number of rows to fit the content.
   You can create custom slots and configure the content of the tab list freely, the same way it's possible when using the `FIXED_SIZE` tab list type.
 
+* [Vertical Slot Order](Vertical-Slot-Order)
+
+  Instead of filling the tab list from left to right first then top to bottom you can also fill it top to bottom first then left to right. 
+
 --------------------------------------------------------------------------------
 
 ### Special pages
