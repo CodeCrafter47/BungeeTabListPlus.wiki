@@ -1,4 +1,3 @@
-asdasdasdas
 Welcome to the BungeeTabListPlus wiki!
 
 --------------------------------------------------------------------------------
