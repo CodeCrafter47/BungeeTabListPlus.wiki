@@ -307,7 +307,7 @@ playerSet: global
 
 playerOrder: "playerServerFirst,serverAlphabetically,vaultGroupInfo,alphabetically"
 
-playerComponent: {text: "${other_server_prefix}${player name}", icon: "${player skin}", ping: "${player ping}"}
+playerComponent: "${other_server_prefix}${player name}"
 ```
 
 #### Info column, two columns for one server, two servers in one column
