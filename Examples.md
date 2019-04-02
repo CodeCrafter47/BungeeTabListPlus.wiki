@@ -573,28 +573,30 @@ components:
 ```
 
 
-#### Separate Admins and normal players
+#### Separate Admins and Regular Players
 
 ![](images/separate-admin-list-config.png)
 
 ```yaml
-showTo: "all"
+showTo: all
 priority: 10
-
-type: FIXED_SIZE
 
 showHeaderFooter: false
 
-defaultIcon: colors/dark_gray.png
-defaultPing: 1000
-size: 60
 playerSets:
   global:
-    filter: "true"
+    filter: true
   admins:
     filter: ${player vault_primary_group} == "Admin"
   nonadmins:
     filter: ${player vault_primary_group} != "Admin"
+
+type: FIXED_SIZE
+size: 60
+
+defaultIcon: colors/dark_gray.png
+defaultPing: 1000
+
 components:
 - {text: "&cServer: &6${viewer server}", icon: "default/server.png", ping: 0}
 - {text: "&cRank: &6${viewer vault_primary_group}", icon: "default/rank.png", ping: 0}
@@ -607,25 +609,25 @@ components:
 - {text: "&e&l━━━━━━━━━━", icon: "colors/dark_gray.png", ping: 1000, alignment: CENTER}
 - !players
   playerSet: admins
-  playerOrder: 'alphabetically'
-  playerComponent: {text: "${player name}", icon: "${player skin}", ping: "${player ping}"}
+  playerOrder: "alphabetically"
+  playerComponent: "${player name}"
   morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
 - !table {} # Adding an empty table component will cause the next component to be in the leftmost column
-- {text: "", icon: "colors/dark_gray.png", ping: 1000}
-- {text: "", icon: "colors/dark_gray.png", ping: 1000}
-- {text: "", icon: "colors/dark_gray.png", ping: 1000}
+-
+-
+-
 - {text: "&e&l━━━━━━━━━━", icon: "colors/dark_gray.png", ping: 1000, alignment: CENTER}
 - {text: "&e&lPlayers", icon: "colors/dark_gray.png", ping: 1000, alignment: CENTER}
 - {text: "&e&l━━━━━━━━━━", icon: "colors/dark_gray.png", ping: 1000, alignment: CENTER}
 - !players
   playerSet: nonadmins
-  playerOrder: 'alphabetically'
-  playerComponent: {text: "${player name}", icon: "${player skin}", ping: "${player ping}"}
+  playerOrder: "alphabetically"
+  playerComponent: "${player name}"
   morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
 - !spacer {}
-- {text: "", icon: "colors/dark_gray.png", ping: 1000}
-- {text: "", icon: "colors/dark_gray.png", ping: 1000}
-- {text: "", icon: "colors/dark_gray.png", ping: 1000}
+-
+-
+-
 - {text: "&6=============", icon: "colors/gold.png", ping: 0}
 - {text: "&6=============", icon: "colors/gold.png", ping: 0}
 - {text: "&6=============", icon: "colors/gold.png", ping: 0}
