@@ -1,22 +1,23 @@
 Welcome to the BungeeTabListPlus wiki!
 
---------------------------------------------------------------------------------
+Getting Started
+===============
 
-### Setup
-
-If you are having trouble installing the plugin correctly these pages will help
-you setting it up correctly.
+These pages provide you with a variety of useful information to help new users setting up the plugin.
+The provided Configuration Examples can help you setup a nice looking tab list in no time.
+And the Lists of Commands, Permissions and Placeholder can be used as Reference whenever you're working with the plugin.
 
 * [Installing the plugin](Installation)
-* [Commands and permissions](Commands)
+* [Global configuration options (`config.yml`)](GlobalConfiguration.md)
+* [List of Commands and Permissions](Commands.md)
+* [List of Placeholders](Placeholders.md)
+* [Configuration Examples](Examples.md)
 
---------------------------------------------------------------------------------
+Tab List Configuration
+======================
 
-### Configuration Basics
-
-The following pages provide you with the knowledge required to manipulate
-BungeeTabListPlus's configuration files. It is recommended that you read all of 
-them in the provided order before you start configuring the plugin.
+The following pages provide you with the knowledge required to edit the configuration files.
+It is recommended that you read all of them in the provided order before you start configuring the plugin.
 
 * [Part 1: Overview](Configuration-Basics-Part-1---Overview)
 * [Part 2: Tablist configuration file structure](Configuration-Basics-Part-2---Tablist-Configuration-File)
@@ -27,9 +28,8 @@ them in the provided order before you start configuring the plugin.
 * [Part 7: Fixed Size Tablist - Adding Players](Configuration-Basics-Part-7---Fixed-Size-Tablist---Adding-Players)
 * [Part 8: Fixed Size Tablist - The Table Component](Configuration-Basics-Part-8---Fixed-Size-Tablist---Table)
 
---------------------------------------------------------------------------------
-
-### Advanced Configuration
+Advanced Configuration
+======================
 
 These pages cover some more advanced topics. You can read them in any order. It is however recommended you read the basic topics above before reading any of the advanced pages.
 
@@ -71,21 +71,10 @@ These pages cover some more advanced topics. You can read them in any order. It 
 
   Instead of filling the tab list from left to right first then top to bottom you can also fill it top to bottom first then left to right. 
 
---------------------------------------------------------------------------------
+Special pages
+=============
 
-### Special pages
-
-* [Configuration examples](Examples)
-
-  Some nice examples of what can be done. You can use these as a starting point to create your own tab list config.
-
-* [List of all Placeholders](Placeholders)
-
-  List of all built-in placeholders.
-
-* [Global configuration options (config.yml)](GlobalConfiguration)
-
-  Detailed explanation of all the options in `config.yml`, just in case you need to edit something in there.
+These are rather technical. Unless you're a developer you probably won't be able make much out of them.
 
 * [List of all Components](Components)
   
@@ -95,9 +84,8 @@ These pages cover some more advanced topics. You can read them in any order. It 
 
   Very technical description of the expression syntax.
 
---------------------------------------------------------------------------------
-
-### Developer Resources
+Developer Resources
+===================
 
 Here are some links which you might find useful working with the plugin's API.
 
