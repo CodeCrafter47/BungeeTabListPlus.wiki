@@ -8,10 +8,10 @@ The provided Configuration Examples can help you setup a nice looking tab list i
 And the Lists of Commands, Permissions and Placeholder can be used as Reference whenever you're working with the plugin.
 
 * [Installing the plugin](Installation)
-* [Global configuration options (`config.yml`)](GlobalConfiguration.md)
-* [List of Commands and Permissions](Commands.md)
-* [List of Placeholders](Placeholders.md)
-* [Configuration Examples](Examples.md)
+* [Global configuration options (`config.yml`)](GlobalConfiguration)
+* [List of Commands and Permissions](Commands)
+* [List of Placeholders](Placeholders)
+* [Configuration Examples](Examples)
 
 Tab List Configuration
 ======================
