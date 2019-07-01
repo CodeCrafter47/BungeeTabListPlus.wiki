@@ -331,3 +331,18 @@ Then you can use the following placeholders:
 | `${server_prefix player server}` | Prefix of the server of a player listed in the tab list. For use in the `playerComponent` |
 | `${server_prefix server}`        | Prefix of the server for use in the `serverHeader` of the _Players by Server_ component. |
 | `${server_prefix server:lobby}`  | Prefix of a specific server.               |
+
+Calculating Things
+------------------
+
+There is a thirds type of custom placeholder: `!compute`.
+You can use it to do some basic calculations with placeholders.
+
+Here is an example:
+```yaml
+customPlaceholders:
+  health_percentage:
+    !compute
+    (${viewer health} / ${viewer max_health}) * 100
+```
+Then use ${health_percentage} anywhere to display the health.
