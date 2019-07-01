@@ -155,6 +155,11 @@ want to use it as condition in the _conditional component_.
 Special placeholders
 ====================
 
+
+ * `${server_count total}` displays the total number of servers in the BungeeCord network.
+   
+ * `${server_count online}` displays the number of servers which are up and running.
+
  * `${time <format>}`
  
    Displays the current time. Example: `${time HH:mm:ss}`. You can find more information about the date format at <https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html>.
