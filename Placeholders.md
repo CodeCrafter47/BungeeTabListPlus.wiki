@@ -169,3 +169,7 @@ Special placeholders
  * `${other_count}` for use in the `morePlayersComponent` option of all components that add players to the tab list.
  
  * `${playerset:<name> size}` number of players in a player set. See [Player sets](PlayerSets).
+ 
+ * `${viewer skin}`
+ 
+   Can be used as the `icon` property of a slot to display the skin of the player looking at the tab list.
