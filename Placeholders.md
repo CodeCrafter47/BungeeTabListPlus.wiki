@@ -104,10 +104,10 @@ In addition to the built-in placeholders presented below you can use placeholder
 ### LuckPerms
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
-| `${viewer luckpermsungee_prefix}` | `${player luckpermsungee_prefix}` |
-| `${viewer luckpermsungee_suffix}` | `${player luckpermsungee_suffix}` |
-| `${viewer luckpermsungee_primary_group}` | `${player luckpermsungee_primary_group}` |
-| `${viewer luckpermsungee_primary_group_weight}` | `${player luckpermsungee_primary_group_weight}` |
+| `${viewer luckpermsbungee_prefix}` | `${player luckpermsbungee_prefix}` |
+| `${viewer luckpermsbungee_suffix}` | `${player luckpermsbungee_suffix}` |
+| `${viewer luckpermsbungee_primary_group}` | `${player luckpermsbungee_primary_group}` |
+| `${viewer luckpermsbungee_primary_group_weight}` | `${player luckpermsbungee_primary_group_weight}` |
 
 ### BungeePerms
 | Viewer Variant | Player Variant
