@@ -5,7 +5,7 @@ All components which insert players to the tab list allow for setting a `playerO
 ```yaml
 !players
 playerSet: global
-playerOrder: "alphabetically"
+playerOrder: "name asc"
 ...
 ```
 
@@ -15,35 +15,22 @@ The `playerOrder` option is set to the comparison rule to use.
 ```yaml
 !players
 playerSet: global
-playerOrder: "vaultGroupInfo,alphabetically"
+playerOrder: "vault_primary_group_weight asc, name asc"
 ...
 ```
 
 The `,` operator can be used to chain as many different comparison rules as you like.
 
-**List of all comparison rules:**
+In theory you can use any placeholder to sort players by simply putting down its id followed by `asc` or `desc`, but to make your life easier here's a list of some useful ones.
 
 | Rule                     | Description                                                                                |
 | ------------------------ |------------------------------------------------------------------------------------------- |
-| `vaultGroupInfo`         | will fill in players with higher ranks first, using info from Vault                        |
-| `vaultGroupInfoReversed` | use this in case the above sorts the players the wrong way, using info from Vault          |
-| `vaultPrefix`            | sorts players by their prefix alphabetically                                               |
-| `bungeePermsGroupInfo`   | will fill in players with higher ranks first, using info from BungeePerms                  |
-| `bungeePermsGroupInfoReversed` | use this in case the above sorts the players the wrong way, using info from BungeePerms |
-| `bungeeCordGroups`       | will fill in players with higher ranks first, using info from BungeeCords config.yml       |
-| `bungeeCordGroupsReversed` | use this in case the above sorts the players the wrong way, using info from BungeeCords config.yml |
-| `youFirst`               | will fill in the player that views the tablist first                                       |
-| `alphabetically`         | will fill in the players in an alphabetic order                                            |
-| `teamfirst`              | players which are in the same team as the player who sees the tablist appear at the top    |
-| `teams`                  | players by teams alphabetically                                                            |
-| `factionfirst`           | players which are in the same faction as the player who sees the tablist appear at the top |
-| `factions`               | players by faction alphabetically                                                          |
-| `worldName`              | players by the name of the world they are playing on alphabetically                        |
-| `playerWorldFirst`       | players which are in the same world as the player who sees the tablist appear at the top   |
-| `serverAlphabetically`   | players by the name of the server they are playing on alphabetically                       |
-| `playerServerFirst`      | players which are in the same server as the player who sees the tablist appear at the top  |
-| `AFKLast`                | players which are afk appear at the end                                                    |
-| `connectedFirst`         | players displayed in the order they joined the server                                      |
-| `connectedLast`          | same as the above, but the player who joined last is displayed first                       |
-| `LuckPermsGroupInfo`     | Players ordered by ranks from LuckPerms. |
-| `LuckPermsGroupInfoReversed` | Players ordered by ranks from LuckPerms. Order is reversed |
+| `name` or `name asc`         | will fill in the players in an alphabetic order. The `asc` is optional.                                            |
+| `name viewer-first`               | will fill in the player that views the tablist first                                       |
+| `vault_primary_group_weight asc`         | Sorts players by the weight of their primary group. For most plugins low weight equals a high rank, so this is the one you'll want to use. |
+| `vault_primary_group_weight desc` | Sorts players by the weight of their primary group, but starting with the highest weight going to the lowest. You need this e.g. for LuckPerms. |
+| `vault_prefix`            | Sorts players by their prefix, alphabetically. You can use this is setting up weights is too complicated for you. |
+| `faction_name viewer-first`           | players which are in the same faction as the player who sees the tablist appear at the top |
+| `faction_name asc`               | players by faction alphabetically                                                          |
+| `server`              | players by the name of the server they are playing on alphabetically                        |
+| `server viewer-first`       | players which are in the same world as the player who sees the tablist appear at the top   |
