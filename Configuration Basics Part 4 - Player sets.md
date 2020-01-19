@@ -6,9 +6,10 @@ Player sets are configured in the tab list configuration file. A simple _player
  
 ```yaml
 playerSets:
-  all_players: # Name of the player set
-    filter: all # Include all players
+  all_players: all
 ```
+
+The above line creates a playerSet called `all_players` that contains all players.
 
 Now you could use the _player set_ to display the number of players on your 
  server in the footer of the tab list:
@@ -29,10 +30,8 @@ Let's create a _player set_ that only contains players on a specific server. For
  
 ```yaml
 playerSets:
-  all_players:
-    filter: all
-  lobby:
-    filter: ${player server} == "lobby"
+  all_players: all
+  lobby: ${player server} == "lobby"
 ```
 
 Now that isn't too difficult. Let's create a _player set_ for a `survival`
@@ -40,20 +39,16 @@ Now that isn't too difficult. Let's create a _player set_ for a `survival`
  
 ```yaml
 playerSets:
-  all_players:
-    filter: all
-  lobby:
-    filter: ${player server} == "lobby"
-  survival:
-    filter: ${player server} == "survival"
+  all_players: all
+  lobby: ${player server} == "lobby"
+  survival: ${player server} == "survival"
 ```
 
 Let's use these to display server player counts in the footer:
 ```yaml
-footer:
-- |-
-  &7Total players:&f ${playerset:all_players size}
-  Lobby: ${playerset:lobby size} | Survival: ${playerset:survival size}
+footer: |-
+        &7Total players:&f ${playerset:all_players size}
+        Lobby: ${playerset:lobby size} | Survival: ${playerset:survival size}
 ```
 
 Another common use case is a player set that contains all players on the same server as the person looking at the tab list.
@@ -61,17 +56,13 @@ Let's add a player set called `same_server` that does exactly that.
 
 ```yaml
 playerSets:
-  all_players:
-    filter: all
-  lobby:
-    filter: ${player server} == "lobby"
-  survival:
-    filter: ${player server} == "survival"
-  same_server:
-    filter: ${player server} == ${viewer server}
+  all_players: all
+  lobby: ${player server} == "lobby"
+  survival: ${player server} == "survival"
+  same_server: ${player server} == ${viewer server}
 ```
 
-Now a word on using [Placeholders](Placeholders) in the `filter` of a _player 
+Now a word on using [Placeholders](Placeholders) when creating a _player 
  set_. You usually want to use `player` variant of the placeholder when creating
  a condition that a player must fulfill to be part of the player set.
 
@@ -83,30 +74,21 @@ Last but not least we create a _player set_ that contains all admins. For this
  
 ```yaml
 playerSets:
-  all_players:
-    filter: all
-  lobby:
-    filter: ${player server} == "lobby"
-  survival:
-    filter: ${player server} == "survival"
-  same_server:
-    filter: ${player server} == ${viewer server}
-  admins:
-    filter: ${player vault_primary_group} == "admin" or ${player vault_primary_group} == "owner"
+  all_players: all
+  lobby: ${player server} == "lobby"
+  survival: ${player server} == "survival"
+  same_server: ${player server} == ${viewer server}
+  admins: ${player vault_primary_group} == "admin" or ${player vault_primary_group} == "owner"
 ```
 
-To increase readability the complex filter can be split up over multiple lines:
+To increase readability the complex definitions can be split up over multiple lines:
  
 ```yaml
 playerSets:
-  all_players:
-    filter: all
-  lobby:
-    filter: ${player server} == "lobby"
-  survival:
-    filter: ${player server} == "survival"
-  admins:
-    filter: |-
+  all_players: all
+  lobby: ${player server} == "lobby"
+  survival: ${player server} == "survival"
+  admins: |
       ${player vault_primary_group} == "admin"
       or ${player vault_primary_group} == "owner"
 ```
@@ -114,46 +96,13 @@ playerSets:
 You could create a player set that contains all non-admins the same way, by listing all the groups, however a better way is to create a filter that says "everyone except admins" by replacing `==` with `!=` and `or` with `and`.
 
 ```yaml
-  admins:
-    filter: |-
+  admins: |
       ${player vault_primary_group} == "admin"
       or ${player vault_primary_group} == "owner"
-  non_admins:
-    filter: |-
+  non_admins: |
       ${player vault_primary_group} != "admin"
       and ${player vault_primary_group} != "owner"
 ```
-
-### Hidden Players
-
-The `playerSets` section of the configuration allows you to configure whether or not to include hidden players for each player set.
-
-```yaml
-playerSets:
-  all_players:
-    filter: true
-    hiddenPlayers: VISIBLE_TO_ADMINS
-  all_players_without_hidden:
-    filter: true
-    hiddenPlayers: INVISIBLE
-  all_players_with_hidden:
-    filter: true
-    hiddenPlayers: VISIBLE
-  lobby:
-    filter: ${player server} == "lobby"
-    hiddenPlayers: VISIBLE_TO_ADMINS
-  survival:
-    filter: ${player server} == "survival"
-    hiddenPlayers: VISIBLE_TO_ADMINS
-```
-
-The hiddenPlayers option is optional. It can be set to the following values:
-
-| Value       | Description                                   |
-| ----------- | --------------------------------------------- |
-| `VISIBLE`   | Hidden players are shown on the tab list.     |
-| `VISIBLE_TO_ADMINS` | Players with the `bungeetablistplus.seevanished` permission can see hidden players. This option is the default. |
-| `INVISIBLE` | Hidden players do not appear on the tab list. |
 
 ### Further examples
 
@@ -162,19 +111,16 @@ Here are some more examples for player sets:
 ```yaml
 playerSets:
   # Player set containing all players on a specific server and world:
-  survival_nether:
-    filter: |-
+  survival_nether: |
       ${player server} == "survival"
       and ${player world} == "world_nether"
-  minigames: # This player set contains players on three different servers
-    filter: |-
+  # This player set contains players on three different servers
+  minigames: |
       ${player server} == "kitpvp"
       or ${player server} == "bedwars"
       or ${player server} == "survivalgames"
-  same_server:
-    filter: ${player server} == ${viewer server}
-  other_server:
-    filter: ${player server} != ${viewer server}
+  same_server: ${player server} == ${viewer server}
+  other_server: ${player server} != ${viewer server}
 ```
 
 --------------------------------------------------------------------------------

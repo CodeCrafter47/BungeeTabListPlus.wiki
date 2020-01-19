@@ -126,8 +126,7 @@ defaultIcon: colors/dark_gray.png
 defaultPing: 1000
 size: 60
 playerSets:
-  global:
-    filter: "true"
+  global: all
 components:
 - {text: "&cServer: &6${viewer server}", icon: "default/server.png", ping: 0}
 - {text: "&cRank: &6${viewer vault_primary_group}", icon: "default/rank.png", ping: 0}

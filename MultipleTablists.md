@@ -29,12 +29,9 @@ defaultPing: 1000
 # The player sets we need
 playerSets:
   # All players
-  global:
-    filter: "true"
+  global: all
   # Online players in your faction
-  faction:
-    filter: |-
-      ${player faction_name} == ${viewer faction_name}
+  faction: ${player faction_name} == ${viewer faction_name}
 
 components:
 - !table

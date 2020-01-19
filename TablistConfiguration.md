@@ -60,8 +60,7 @@ customPlaceholders:
     false: "&c${viewer ping}"
 
 playerSets:
-  global:
-    filter: "true"
+  global: all
 
 type: FIXED_SIZE
 ```
@@ -187,9 +186,7 @@ Player sets are required to display players and player counts on the tab list. T
   
 ```yaml
 playerSets:
-  global:
-    filter: "true"
-    hiddenPlayers: VISIBLE_TO_ADMINS
+  global: all
   ...
 ```
 
@@ -198,14 +195,14 @@ Some more examples:
 playerSets:
   # The global player set contains all players (hidden players are only visible to admins)
   global:
-    filter: "true"
+    filter: all
   # All players, except for hidden players
   global_without_hidden:
-    filter: "true"
+    filter: all
     hiddenPlayers: INVISIBLE
   # All players, always contains hidden players.
   global_with_hidden:
-    filter: "true"
+    filter: all
     hiddenPlayers: VISIBLE
   survival:
     filter: |-

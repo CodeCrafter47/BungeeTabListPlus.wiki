@@ -15,8 +15,7 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: all
+  all_players: all
 
 type: FIXED_SIZE
 
@@ -54,8 +53,7 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: "all"
+  all_players: "all"
 
 # cut off long text and append 3 dots
 longText: CROP_3DOTS
@@ -88,8 +86,7 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: "all"
+  all_players: "all"
 
 type: FIXED_SIZE
 

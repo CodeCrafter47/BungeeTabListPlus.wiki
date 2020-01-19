@@ -63,9 +63,10 @@ customPlaceholders:
     true: ${viewer_colored_ping0}
     false: "&c${viewer ping}"
 
+hiddenPlayers: VISIBLE_TO_ADMINS
+
 playerSets:
-  global:
-    filter: "true"
+  all_players: all
 
 type: FIXED_SIZE
 ```
@@ -94,6 +95,8 @@ size: 60
 defaultIcon: colors/dark_gray.png
 defaultPing: 1000
 
+longText: CROP_2DOTS
+
 components:
 - {text: "&cServer: &6${viewer server}", icon: "default/server.png", ping: 0}
 - {text: "&cRank: &6${viewer vault_primary_group}", icon: "default/rank.png", ping: 0}
@@ -102,7 +105,7 @@ components:
 -
 -
 - !players_by_server
-  playerSet: global
+  playerSet: all_players
   serverHeader:
   - {text: "&e&n${server}&f&o (${server_player_count}):", icon: "colors/yellow.png", ping: 0}
   serverSeparator:
@@ -112,76 +115,22 @@ components:
   includeEmptyServers: true
   playerComponent: "${player vault_prefix}${player name}${afk_tag}"
   morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
-- !spacer {}
+- !spacer
 -
 -
 -
-- !animated
-  interval: 0.2
-  components:
-  - {text: "&6&c=&6==============", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=&c=&6=============", icon: "colors/gold.png", ping: 0}
-  - {text: "&6==&c=&6============", icon: "colors/gold.png", ping: 0}
-  - {text: "&6===&c=&6===========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6====&c=&6==========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=====&c=&6=========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6======&c=&6========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=======&c=&6=======", icon: "colors/gold.png", ping: 0}
-  - {text: "&6========&c=&6======", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=========&c=&6=====", icon: "colors/gold.png", ping: 0}
-  - {text: "&6==========&c=&6====", icon: "colors/gold.png", ping: 0}
-  - {text: "&6===========&c=&6===", icon: "colors/gold.png", ping: 0}
-  - {text: "&6============&c=&6==", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=============&c=&6=", icon: "colors/gold.png", ping: 0}
-  - {text: "&6==============&c=&6", icon: "colors/gold.png", ping: 0}
-- !animated
-  interval: 0.2
-  components:
-  - {text: "&6&c=&6==============", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=&c=&6=============", icon: "colors/gold.png", ping: 0}
-  - {text: "&6==&c=&6============", icon: "colors/gold.png", ping: 0}
-  - {text: "&6===&c=&6===========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6====&c=&6==========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=====&c=&6=========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6======&c=&6========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=======&c=&6=======", icon: "colors/gold.png", ping: 0}
-  - {text: "&6========&c=&6======", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=========&c=&6=====", icon: "colors/gold.png", ping: 0}
-  - {text: "&6==========&c=&6====", icon: "colors/gold.png", ping: 0}
-  - {text: "&6===========&c=&6===", icon: "colors/gold.png", ping: 0}
-  - {text: "&6============&c=&6==", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=============&c=&6=", icon: "colors/gold.png", ping: 0}
-  - {text: "&6==============&c=&6", icon: "colors/gold.png", ping: 0}
-- !animated
-  interval: 0.2
-  components:
-  - {text: "&6&c=&6==============", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=&c=&6=============", icon: "colors/gold.png", ping: 0}
-  - {text: "&6==&c=&6============", icon: "colors/gold.png", ping: 0}
-  - {text: "&6===&c=&6===========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6====&c=&6==========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=====&c=&6=========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6======&c=&6========", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=======&c=&6=======", icon: "colors/gold.png", ping: 0}
-  - {text: "&6========&c=&6======", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=========&c=&6=====", icon: "colors/gold.png", ping: 0}
-  - {text: "&6==========&c=&6====", icon: "colors/gold.png", ping: 0}
-  - {text: "&6===========&c=&6===", icon: "colors/gold.png", ping: 0}
-  - {text: "&6============&c=&6==", icon: "colors/gold.png", ping: 0}
-  - {text: "&6=============&c=&6=", icon: "colors/gold.png", ping: 0}
-  - {text: "&6==============&c=&6", icon: "colors/gold.png", ping: 0}
 - {text: "&cTime: &6${time H:mm:ss}", icon: "default/clock.png", ping: 0}
-- {text: "&cPlayers: &6${playerset:global size}", icon: "default/players.png", ping: 0}
-- {text: "&cBalance: &6${viewer vault_balance 1.2}", icon: "default/balance.png", ping: 0}
+- {text: "&cPlayers: &6${playerset:all_players size}", icon: "default/players.png", ping: 0}
+- {text: "&cBalance: &6${viewer vault_balance}", icon: "default/balance.png", ping: 0}
 ```
 
 `DYNAMIC_SIZE` Specific Part
 ============================
 
 ```yaml
-playerSet: global
+playerSet: all_players
 
-playerOrder: "vaultGroupInfo,alphabetically"
+playerOrder: "vault_primary_group_weight asc,name"
 
 playerComponent: "${player name}"
 ```

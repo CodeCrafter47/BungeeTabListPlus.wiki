@@ -13,10 +13,10 @@ priority: 10
 
 showHeaderFooter: false
 
+hiddenPlayers: VISIBLE
+
 playerSets:
-  global:
-    filter: "true"
-    hiddenPlayers: VISIBLE
+  global: all
 
 type: DYNAMIC_SIZE_FIXED_COLUMNS
 
@@ -56,10 +56,10 @@ priority: 10
 
 showHeaderFooter: false
 
+hiddenPlayers: VISIBLE
+
 playerSets:
-  global:
-    filter: "true"
-    hiddenPlayers: VISIBLE
+  global: all
 
 type: DYNAMIC_SIZE_FIXED_COLUMNS
 

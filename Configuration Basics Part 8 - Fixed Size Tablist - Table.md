@@ -15,12 +15,9 @@ showHeaderFooter: false
 
 # Three player sets, one for each server
 playerSets:
-  lobby:
-    filter: ${player server} == "spawn"
-  survival:
-    filter: ${player server} == "survival"
-  creative:
-    filter: ${player server} == "creative"
+  lobby: ${player server} == "spawn"
+  survival: ${player server} == "survival"
+  creative: ${player server} == "creative"
 
 type: FIXED_SIZE
 size: 60
@@ -104,14 +101,10 @@ showHeaderFooter: false
 
 # Three player sets, one for each server
 playerSets:
-  all_players:
-    filter: all
-  lobby:
-    filter: ${player server} == "spawn"
-  survival:
-    filter: ${player server} == "survival"
-  creative:
-    filter: ${player server} == "creative"
+  all_players: all
+  lobby: ${player server} == "spawn"
+  survival: ${player server} == "survival"
+  creative: ${player server} == "creative"
 
 type: FIXED_SIZE
 size: 60
@@ -217,14 +210,10 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: all
-  lobby:
-    filter: ${player server} == "spawn"
-  survival:
-    filter: ${player server} == "survival"
-  creative:
-    filter: ${player server} == "creative"
+  all_players: all
+  lobby: ${player server} == "spawn"
+  survival: ${player server} == "survival"
+  creative: ${player server} == "creative"
 
 type: FIXED_SIZE
 size: 80 # The size of the tab list is increased to 80

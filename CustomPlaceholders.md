@@ -346,3 +346,31 @@ customPlaceholders:
     (${viewer health} / ${viewer max_health}) * 100
 ```
 Then use ${health_percentage} anywhere to display the health.
+
+Animations:
+-----------
+
+It is possible to do animations using the `!animated` custom placeholder. The following example creates a `${animated_bars}` placeholder that can be used anywhere on the tab list.
+
+```yaml
+customPlaceholders:
+  animated_bars:
+  !animated
+  interval: 0.2
+  elements:
+  - "&6&c=&6=============="
+  - "&6=&c=&6============="
+  - "&6==&c=&6============"
+  - "&6===&c=&6==========="
+  - "&6====&c=&6=========="
+  - "&6=====&c=&6========="
+  - "&6======&c=&6========"
+  - "&6=======&c=&6======="
+  - "&6========&c=&6======"
+  - "&6=========&c=&6====="
+  - "&6==========&c=&6===="
+  - "&6===========&c=&6==="
+  - "&6============&c=&6=="
+  - "&6=============&c=&6="
+  - "&6==============&c=&6"
+```

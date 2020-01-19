@@ -61,15 +61,14 @@ defaultIcon: colors/dark_gray.png
 defaultPing: 1000
 size: 60
 playerSets:
-  global:
-    filter: "true"
+  all_players: all
 components:
 - {text: "&cServer: &6${viewer server}", icon: "default/server.png", ping: 0}
 - {text: "&cRank: &6${viewer vault_primary_group}", icon: "default/rank.png", ping: 0}
 # Show ping in different colors depending on how good/ bad it is
 - {text: "&cPing: ${viewer_colored_ping}ms", icon: "default/ping.png", ping: 0}
 - !players_by_server
-  playerSet: global
+  playerSet: all_players
   serverHeader:
   - {text: "", icon: "colors/dark_gray.png", ping: 1000}
   - {text: "", icon: "colors/dark_gray.png", ping: 1000}
@@ -139,7 +138,7 @@ components:
   - {text: "&6=============&c=&6=", icon: "colors/gold.png", ping: 0}
   - {text: "&6==============&c=&6", icon: "colors/gold.png", ping: 0}
 - {text: "&cTime: &6${time H:mm:ss}", icon: "default/clock.png", ping: 0}
-- {text: "&cPlayers: &6${playerset:global size}", icon: "default/players.png", ping: 0}
+- {text: "&cPlayers: &6${playerset:all_players size}", icon: "default/players.png", ping: 0}
 - {text: "&cBalance: &6${viewer vault_balance 1.2}", icon: "default/balance.png", ping: 0}
 
 ```
@@ -207,17 +206,10 @@ defaultIcon: colors/dark_gray.png
 defaultPing: 1000
 size: 60
 playerSets:
-  global:
-    filter: "true"
-  lobby:
-    filter: |-
-      ${player server} == "lobby"
-  survival:
-    filter: |-
-      ${player server} == "survival"
-  creative:
-    filter: |-
-      ${player server} == "creative"
+  all_players: all
+  lobby: ${player server} == "lobby"
+  survival: ${player server} == "survival"
+  creative: ${player server} == "creative"
 components:
 - !table
   columns:
@@ -298,12 +290,13 @@ customPlaceholders:
     true: '&f'
     false: '&7'
 
-playerSets:
-  global:
-    filter: "true"
-    hiddenPlayers: "VISIBLE" # Hidden players show up on the tab list, avoids gliches
+# Hidden players show up on the tab list, avoids gliches
+hiddenPlayers: VISIBLE
 
-playerSet: global
+playerSets:
+  all_players: all
+
+playerSet: all_players
 
 playerOrder: "playerServerFirst,serverAlphabetically,vaultGroupInfo,alphabetically"
 
@@ -327,17 +320,10 @@ defaultPing: 1000
 size: 80
 
 playerSets:
-  global:
-    filter: "true"
-  lobby:
-    filter: |-
-      ${player server} == "spawn"
-  survival:
-    filter: |-
-      ${player server} == "survival"
-  creative:
-    filter: |-
-      ${player server} == "creative"
+  all_players: all
+  lobby: ${player server} == "spawn"
+  survival: ${player server} == "survival"
+  creative: ${player server} == "creative"
 
 components:
 - !table
@@ -356,7 +342,7 @@ components:
     - {text: "&6${viewer ping}ms", icon: "default/ping.png", ping: 0}
     - {text: "", icon: "colors/gold.png", ping: 0}
     - {text: "&cPlayers:", icon: "default/players.png", ping: 0}
-    - {text: "&6${playerset:global size}", icon: "default/players.png", ping: 0}
+    - {text: "&6${playerset:all_players size}", icon: "default/players.png", ping: 0}
     - {text: "", icon: "colors/gold.png", ping: 0}
     - {text: "&cBalance:", icon: "default/balance.png", ping: 0}
     - {text: "&6${viewer vault_balance}", icon: "default/balance.png", ping: 0}
@@ -440,16 +426,14 @@ defaultIcon: colors/dark_gray.png
 defaultPing: 1000
 size: 60
 playerSets:
-  global:
-    filter: "true"
-    hiddenPlayers: VISIBLE_TO_ADMINS
+  all_players: all
 components:
 - {text: "&cName", icon: "default/players.png", ping: 0}
 - {text: "&cServer", icon: "default/server.png", ping: 0}
 - {text: "&cPing", icon: "default/ping.png", ping: 0}
 # Here are the players
 - !players
-  playerSet: global
+  playerSet: all_players
   playerComponent:
     - {text: "${player name}", icon: "${player skin}", ping: "${player ping}"}
     - {text: "${player server}", icon: "${player skin}", ping: "${player ping}"}
@@ -462,7 +446,7 @@ components:
 - {text: "", icon: "colors/dark_gray.png", ping: 1000}
 - {text: "", icon: "colors/dark_gray.png", ping: 1000}
 - {text: "&cTime: &6${time H:mm:ss}", icon: "default/clock.png", ping: 0}
-- {text: "&cPlayers: &6${playerset:global size}", icon: "default/players.png", ping: 0}
+- {text: "&cPlayers: &6${playerset:all_players size}", icon: "default/players.png", ping: 0}
 - {text: "&cMC-Version: &6${viewer client_version}", icon: "colors/gold.png", ping: 0}
 ```
 
@@ -519,12 +503,8 @@ defaultIcon: colors/dark_gray.png
 defaultPing: 1000
 size: 60
 playerSets:
-  global:
-    filter: "true"
-    hiddenPlayers: VISIBLE_TO_ADMINS
-  currentserver:
-    filter: "${player server} == ${viewer server}"
-    hiddenPlayers: VISIBLE_TO_ADMINS
+  all_players: all
+  currentserver: ${player server} == ${viewer server}
 components:
 - {text: "&cServer: &6${viewer server}", icon: "default/server.png", ping: 0}
 - {text: "&cRank: &6${viewer vault_primary_group}", icon: "default/rank.png", ping: 0}
@@ -568,7 +548,7 @@ components:
 - *animated_line
 - *animated_line
 - {text: "&cTime: &6${time H:mm:ss}", icon: "default/clock.png", ping: 0}
-- {text: "&cPlayers: &6${playerset:global size}", icon: "default/players.png", ping: 0}
+- {text: "&cPlayers: &6${playerset:all_players size}", icon: "default/players.png", ping: 0}
 - {text: "&cBalance: &6${viewer vault_balance 1.2}$", icon: "default/balance.png", ping: 0}
 ```
 
@@ -584,12 +564,9 @@ priority: 10
 showHeaderFooter: false
 
 playerSets:
-  global:
-    filter: true
-  admins:
-    filter: ${player vault_primary_group} == "Admin"
-  nonadmins:
-    filter: ${player vault_primary_group} != "Admin"
+  all_players: all
+  admins: ${player vault_primary_group} == "Admin"
+  nonadmins: ${player vault_primary_group} != "Admin"
 
 type: FIXED_SIZE
 size: 60
@@ -632,6 +609,6 @@ components:
 - {text: "&6=============", icon: "colors/gold.png", ping: 0}
 - {text: "&6=============", icon: "colors/gold.png", ping: 0}
 - {text: "&cTime: &6${time H:mm:ss}", icon: "default/clock.png", ping: 0}
-- {text: "&cPlayers: &6${playerset:global size}", icon: "default/players.png", ping: 0}
+- {text: "&cPlayers: &6${playerset:all_players size}", icon: "default/players.png", ping: 0}
 - {text: "&cBalance: &6${viewer vault_balance}", icon: "default/balance.png", ping: 0}
 ```

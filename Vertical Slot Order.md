@@ -31,8 +31,7 @@ showTo: all
 priority: 1
 showHeaderFooter: false
 playerSets:
-  all_players:
-    filter: "true"
+  all_players: all
 type: FIXED_SIZE
 size: 40
 defaultIcon: colors/dark_gray.png
@@ -78,8 +77,7 @@ showTo: all
 priority: 10
 showHeaderFooter: false
 playerSets:
-  all_players:
-    filter: "true"
+  all_players: all
 type: FIXED_SIZE
 size: 40
 defaultIcon: colors/dark_gray.png
@@ -115,10 +113,8 @@ priority: 100
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: all
-  admins:
-    filter: ${player vault_primary_group} == "Admin"
+  all_players: all
+  admins: ${player vault_primary_group} == "Admin"
 
 type: FIXED_SIZE
 size: 60
@@ -177,10 +173,8 @@ priority: 100
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: all
-  admins:
-    filter: ${player vault_primary_group} == "Admin"
+  all_players: all
+  admins: ${player vault_primary_group} == "Admin"
 
 type: FIXED_SIZE
 size: 60

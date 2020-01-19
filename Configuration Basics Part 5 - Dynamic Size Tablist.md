@@ -12,10 +12,11 @@ Now here's a tab list configuration file to create a dynamic size tab list:
 showTo: "all"
 priority: 0
 
+# Hidden players show up on the tab list, avoids glitches
+hiddenPlayers: VISIBLE
+
 playerSets:
-  all_players: # A player set containing all players
-    filter: "true"
-    hiddenPlayers: "VISIBLE" # Hidden players show up on the tab list, avoids glitches
+  all_players: all
 
 # A simple header and footer
 showHeaderFooter: true

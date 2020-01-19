@@ -1,4 +1,37 @@
-Animations can be created using the `!animated` component. It allows to specify an interval and a list of components to cycle through. Here's a simple example:
+
+The `!animated` Custom Placeholder
+----------------------------------
+
+It is possible to do animations using the `!animated` custom placeholder. The following example creates a `${animated_bars}` placeholder that can be used anywhere on the tab list.
+
+![](images/animation-1.gif)
+```yaml
+customPlaceholders:
+  animated_bars:
+  !animated
+  interval: 0.2
+  elements:
+  - "&6&c=&6=============="
+  - "&6=&c=&6============="
+  - "&6==&c=&6============"
+  - "&6===&c=&6==========="
+  - "&6====&c=&6=========="
+  - "&6=====&c=&6========="
+  - "&6======&c=&6========"
+  - "&6=======&c=&6======="
+  - "&6========&c=&6======"
+  - "&6=========&c=&6====="
+  - "&6==========&c=&6===="
+  - "&6===========&c=&6==="
+  - "&6============&c=&6=="
+  - "&6=============&c=&6="
+  - "&6==============&c=&6"
+```
+
+The `!animated` Component
+-------------------------
+
+Another way to create animations is using the `!animated` component. It allows to specify an interval and a list of components to cycle through. Here's a simple example:
 
 ![](images/animation-1.gif)
 ```yaml
@@ -31,8 +64,7 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: "all"
+  all_players: "all"
 
 type: FIXED_SIZE
 

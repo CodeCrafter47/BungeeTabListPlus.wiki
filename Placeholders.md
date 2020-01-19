@@ -33,6 +33,7 @@ In addition to the built-in placeholders presented below you can use placeholder
 | `${viewer session_duration_hours}` | `${viewer session_duration_hours}` |
 | `${viewer session_duration_minutes}` | `${viewer session_duration_minutes}` |
 | `${viewer session_duration_seconds}` | `${viewer session_duration_seconds}` |
+| `${viewer session_duration_total_seconds}` | `${viewer session_duration_total_seconds}` |
 
 ### Essentials
 | Viewer Variant | Player Variant
@@ -78,6 +79,7 @@ In addition to the built-in placeholders presented below you can use placeholder
 | `${viewer vault_currency}` | `${player vault_currency}`
 | `${viewer vault_currency_plural}` | `${player vault_currency_plural}`
 | `${viewer vault_primary_group}` | `${player vault_primary_group}`
+| `${viewer vault_primary_group_weight}` | `${player vault_primary_group_weight}`
 | `${viewer vault_player_prefix}` | `${player vault_player_prefix}`
 | `${viewer vault_prefix}` | `${player vault_prefix}`
 | `${viewer vault_primary_group_prefix}` | `${player vault_primary_group_prefix}`
@@ -102,9 +104,10 @@ In addition to the built-in placeholders presented below you can use placeholder
 ### LuckPerms
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
-| `${viewer luckperms_prefix}` | `${player luckperms_prefix}` |
-| `${viewer luckperms_suffix}` | `${player luckperms_suffix}` |
-| `${viewer luckperms_primary_group}` | `${player luckperms_primary_group}` |
+| `${viewer luckpermsungee_prefix}` | `${player luckpermsungee_prefix}` |
+| `${viewer luckpermsungee_suffix}` | `${player luckpermsungee_suffix}` |
+| `${viewer luckpermsungee_primary_group}` | `${player luckpermsungee_primary_group}` |
+| `${viewer luckpermsungee_primary_group_weight}` | `${player luckpermsungee_primary_group_weight}` |
 
 ### BungeePerms
 | Viewer Variant | Player Variant
@@ -112,6 +115,8 @@ In addition to the built-in placeholders presented below you can use placeholder
 | `${viewer bungeeperms_display}` | `${player bungeeperms_display}`
 | `${viewer bungeeperms_prefix}` | `${player bungeeperms_prefix}`
 | `${viewer bungeeperms_primary_group}` | `${player bungeeperms_primary_group}`
+| `${viewer bungeeperms_primary_group_weight}` | `${player bungeeperms_primary_group_weight}`
+| `${viewer bungeeperms_primary_group_rank}` | `${player bungeeperms_primary_group_rank}`
 | `${viewer bungeeperms_primary_group_prefix}` | `${player bungeeperms_primary_group_prefix}`
 | `${viewer bungeeperms_suffix}` | `${player bungeeperms_suffix}`
 | `${viewer bungeeperms_user_prefix}` | `${player bungeeperms_user_prefix}`

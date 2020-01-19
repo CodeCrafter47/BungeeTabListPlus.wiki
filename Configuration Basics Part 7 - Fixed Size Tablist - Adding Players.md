@@ -26,8 +26,7 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: "all"
+  all_players: all
 
 type: FIXED_SIZE
 
@@ -73,8 +72,7 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: "all"
+  all_players: all
 
 type: FIXED_SIZE
 
@@ -119,8 +117,7 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: "all"
+  all_players: all
 
 type: FIXED_SIZE
 
@@ -194,8 +191,7 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: "all"
+  all_players: all
 
 type: FIXED_SIZE
 
@@ -279,8 +275,7 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: "all"
+  all_players: all
 
 type: FIXED_SIZE
 
@@ -326,8 +321,7 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: "all"
+  all_players: all
 
 type: FIXED_SIZE
 
@@ -378,8 +372,7 @@ priority: 1
 showHeaderFooter: false
 
 playerSets:
-  all_players:
-    filter: "all"
+  all_players: all
 
 type: FIXED_SIZE
 
