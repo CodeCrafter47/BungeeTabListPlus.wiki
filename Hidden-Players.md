@@ -1,5 +1,7 @@
 It is possible to configure whether vanished players will show up on the tab list and who will be able to see them. You can also modify the appearance of hidden players on the tab list so they can be identified as such.
 
+**Note:** You _need_ to install BungeeTabListPlus_BukkitBridge on _all_ Bukkit/ Spigot servers for this to work.
+
 Supported Vanish Plugins
 ------------------------
 
