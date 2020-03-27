@@ -12,6 +12,7 @@ For this to work you must be using one of the following vanish plugins:
 * CMI
 * VanishNoPacket
 * ProxySuite
+* ProtocolVanish
 
 Configure who can see Vanished Players
 --------------------------------------

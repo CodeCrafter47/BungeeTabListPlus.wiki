@@ -32,6 +32,12 @@
    
    Toggles between hidden/ not hidden.
  
+ * `/btlp debug hidden [player]`
+   
+   Required permissions: `bungeetablistplus.command` and `bungeetablistplus.admin`
+   
+   Shows whether the player can see other hidden players on the tab list, whether the player is hidden himself and why the player is hidden.
+ 
  * `/btlp fake add <name>`
    
    Required permissions: `bungeetablistplus.command` and `bungeetablistplus.admin`

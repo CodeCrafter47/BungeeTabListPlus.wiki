@@ -374,3 +374,14 @@ customPlaceholders:
     - "&6=============&c=&6="
     - "&6==============&c=&6"
 ```
+
+Creating Aliases:
+-----------------
+
+You can use custom placeholders to create simple aliases for commonly used text.
+The following example creates a `${bars}` placeholder that will be replaced with `===============` when used somewhere in the tab list.
+
+```yaml
+customPlaceholders:
+  bars: "&6==============="
+```

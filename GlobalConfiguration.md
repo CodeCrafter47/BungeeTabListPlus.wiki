@@ -14,6 +14,12 @@ Some global options can be configured in config.yml. Here's a list of all option
 
 * `pingDelay: -1`
   This is only relevant for the {onlineState} variable which shows whether a server of your network is currently online or offline. To know whether a server is online or offline the plugin needs to periodically ping all your servers. You can choose the interval (in seconds) it does so here. To disable the feature set `pingDelay` to -1.
+  
+* `disableCustomTabListForSpectators: true`
+
+   Disables the custom tab list for players in spectators mode.
+   As a result those players will see the vanilla tab list of the server.
+   If you do not use this option players in spectator mode will see the fake players created by BungeeTabListPlus in the teleport menu.
 
 * **Fake players**
   

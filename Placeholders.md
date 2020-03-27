@@ -135,6 +135,13 @@ In addition to the built-in placeholders presented below you can use placeholder
 | ---------------- | --------------------
 | `${viewer redisbungee_server_id}` | `${player redisbungee_server_id}` |
 
+### Nucleus
+| Viewer Variant | Player Variant
+| ---------------- | --------------------
+| `${viewer nucleus_afk}` | `${player nucleus_afk}` |
+| `${viewer nucleus_nick}` | `${player nucleus_nick}` |
+
+
 Server bound placeholders
 =========================
 
