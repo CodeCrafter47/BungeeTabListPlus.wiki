@@ -10,7 +10,7 @@ Special tab list for the Factions server
 # tabLists/Factions.yml
 
 # This tab list should be shown to players on the factions server.
-showTo: '${viewer server} == "factions"'
+showTo: ${viewer server} == "factions"
 # Priority should be higher than the one of the default tab list.
 priority: 25
 
@@ -66,8 +66,7 @@ components:
       morePlayersComponent: {text: "... and ${other_count} others", icon: "default/players.png", ping: 0}
     2: # 3rd column
     - !conditional # In the third column there is different content depending on whether the player is member of a faction or not.
-      condition: |-
-        ${viewer faction_name} == ""
+      condition: ${viewer faction_name} == ""
       true: # Not in a faction
       - {text: "&6Faction list", icon: "colors/gold.png", alignment: CENTER} # 1st row
       -
