@@ -375,6 +375,24 @@ customPlaceholders:
     - "&6==============&c=&6"
 ```
 
+Another use case for the `!animated` custom placeholder type is creating a color prefix that changes every second.
+The following example creates a `${color_prefix}` which you can put in front of player names, or any other place, to make the text continuously change its color.
+```yaml
+customPlaceholders:
+  color_prefix:
+    !animated
+    interval: 1.0
+    elements:
+    - "&9"
+    - "&b"
+    - "&a"
+    - "&e"
+    - "&6"
+    - "&c"
+    - "&d"
+    - "&5"
+```
+
 Creating Aliases:
 -----------------
 
