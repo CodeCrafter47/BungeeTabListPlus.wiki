@@ -1,14 +1,12 @@
 This page shows how to use the _table_ component to customize the layout of
  your tab list.
 
---------------------------------------------------------------------------------
-
 ### Splitting the tab list into columns
 
 ![](images/fixed-size-table-1.png)
 
 ```yaml
-showTo: 'true'
+showTo: all
 priority: 1
 
 showHeaderFooter: false
@@ -48,7 +46,7 @@ components:
       morePlayersComponent: {text: "... and ${other_count} others", icon: "default/players.png", ping: 0}
 ```
 
-Here the `!table` marker tells the plugin that we want to use a _table_
+Here the `!table` tag tells the plugin that we want to use a _table_
  component. Then we use the `columns` option to specify the content of each
  column. The content of each column is again a list of components. In our case
  we have a custom slot we use to display the server name and below a _players_
@@ -94,7 +92,7 @@ Now we change the left-most column to display some custom slots instead of the
 ![](images/fixed-size-table-2.png)
 
 ```yaml
-showTo: 'true'
+showTo: all
 priority: 1
 
 showHeaderFooter: false
@@ -204,7 +202,7 @@ Now we want to use two columns for the survival server:
 Here's how it is done:
 
 ```yaml
-showTo: 'true'
+showTo: all
 priority: 1
 
 showHeaderFooter: false
@@ -267,3 +265,7 @@ components:
       playerComponent: "${player name}"
       morePlayersComponent: {text: "... and ${other_count} others", icon: "default/players.png", ping: 0}
 ```
+
+--------------------------------------------------------------------------------
+
+Next: [Vertical Slot Order](Vertical-Slot-Order)
