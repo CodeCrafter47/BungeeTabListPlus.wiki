@@ -1,6 +1,7 @@
 
-Some global options can be configured in config.yml. Here's a list of all options with detailed description:
-  
+Some global options can be configured in `config.yml`.
+This page provides a list of all options with detailed description.
+
 * ##### `checkForUpdates: true`
 
   If enabled BungeeTabListPlus will automatically check whether an update is available. You can see whether an update is available by typing `/btlp`. You have to download and install the update yourself.
