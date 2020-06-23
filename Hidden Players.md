@@ -12,6 +12,8 @@ For this to work you must be using one of the following vanish plugins:
 * VanishNoPacket
 * ProxySuite
 * ProtocolVanish
+* StaffFacilities
+* Nucleus
 
 ### Configure who can see Vanished Players
 
