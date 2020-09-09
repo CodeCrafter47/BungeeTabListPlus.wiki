@@ -11,6 +11,19 @@ You can see the difference in the following comparison.
 
 As you can see the `!players` component just lists the players while the `!players_by_server` component displays them grouped by server.
 
+### Content
+ * [Using the `!players` component](#using-the-players-component)
+    * [Options of the `!players` Component](#options-of-the-players-component)
+    * [Adding Back our Custom Slots](#adding-back-our-custom-slots)
+    * [Adding Custom Slots at the Bottom](#adding-custom-slots-at-the-bottom)
+    * [Using the `!players` Component Multiple Times](#using-the-players-component-multiple-times)
+ * [Using the `!players_by_server` component](#using-the-players_by_server-component)
+    * [Options of the `!players_by_server` Component](#options-of-the-players_by_server-component)
+    * [Adding Custom Slots at the Top](#adding-custom-slots-at-the-top)
+    * [Adding an Empty Row Between the Servers](#adding-an-empty-row-between-the-servers)
+ * [Adding Custom Slots at the Bottom](#adding-custom-slots-at-the-bottom)
+ * [Further reading](#further-reading)
+
 ### Using the `!players` component
 
 In the following you see a very simplistic example displaying players on the tab list using the `!players` component.

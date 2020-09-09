@@ -1,3 +1,10 @@
+### Content
+    * [The icons next to the player name in the tab list are not showing up](#the-icons-next-to-the-player-name-in-the-tab-list-are-not-showing-up)
+    * [Players in spectator mode cannot see the custom tab list](#players-in-spectator-mode-cannot-see-the-custom-tab-list)
+    * [I get `Size 80 defined in default.yml is not supported by client.`](#i-get-size-80-defined-in-default.yml-is-not-supported-by-client.)
+    * [How to create a separate tab list configuration for 1.7.x players](#how-to-create-a-separate-tab-list-configuration-for-1.7.x-players)
+    * [How to set, that only players on a local server can be seen?](#how-to-set,-that-only-players-on-a-local-server-can-be-seen?)
+    * [Can I use this plugin on Bukkit, i.e. without BungeeCord?](#can-i-use-this-plugin-on-bukkit,-i.e.-without-bungeecord?)
 
 #### The icons next to the player name in the tab list are not showing up
 

@@ -1,4 +1,15 @@
 
+### Content
+ * [Maven Repository](#maven-repository)
+ * [Javadoc](#javadoc)
+ * [Bukkit side API](#bukkit-side-api)
+ * [Bungee side API](#bungee-side-api)
+    * [Add the BungeeTabListPlus API dependency to your project](#add-the-bungeetablistplus-api-dependency-to-your-project)
+    * [Adding custom placeholders](#adding-custom-placeholders)
+    * [Creating a custom tab list](#creating-a-custom-tab-list)
+    * [Controlling fake players](#controlling-fake-players)
+ * [Sponge side API](#sponge-side-api)
+
 ### Maven Repository
 
 To get easy access to the required dependencies you should add my maven repository to your project.

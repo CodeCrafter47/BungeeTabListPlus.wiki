@@ -1,6 +1,12 @@
 This page shows how to use the _table_ component to customize the layout of
  your tab list.
 
+### Content
+ * [Splitting the tab list into columns](#splitting-the-tab-list-into-columns)
+ * [Using one column only for custom slots](#using-one-column-only-for-custom-slots)
+ * [Displaying two servers in one column](#displaying-two-servers-in-one-column)
+ * [Using multiple columns for a server](#using-multiple-columns-for-a-server)
+
 ### Splitting the tab list into columns
 
 ![](images/fixed-size-table-1.png)
