@@ -20,7 +20,7 @@
  * [Special placeholders](#special-placeholders)
     * [`${time <format>}`](#time-format)
     * [`${other_count}`](#other_count)
-    * [`${playerset:<name> size}`](#playerset:name-size)
+    * [`${playerset:<name> size}`](#playersetname-size)
     * [`${viewer skin}`](#viewer-skin)
     * [`${server_player_count}`](#server_player_count)
     * [`${server_count total}`](#server_count-total)
