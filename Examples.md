@@ -2,8 +2,8 @@
 ### Content
  * [Players Grouped by Server](#players-grouped-by-server)
  * [One Column per Server](#one-column-per-server)
- * [Global Tab List, Dynamic Size](#global-tab-list,-dynamic-size)
- * [Info Column, Two Columns for One Server, Two Servers in One Column](#info-column,-two-columns-for-one-server,-two-servers-in-one-column)
+ * [Global Tab List, Dynamic Size](#global-tab-list-dynamic-size)
+ * [Info Column, Two Columns for One Server, Two Servers in One Column](#info-column-two-columns-for-one-server-two-servers-in-one-column)
  * [Using Multiple Slots per Player](#using-multiple-slots-per-player)
  * [Only Display Players on the Same Server](#only-display-players-on-the-same-server)
  * [Separate Admins and Regular Players](#separate-admins-and-regular-players)
