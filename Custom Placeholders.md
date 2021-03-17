@@ -340,15 +340,15 @@ The following types of custom placeholders are available:
         
         The following style presets are available:
         
-        | style | preview |
-        | ----- | ------- |
-        | `default` | ![](images/progress_bar_default.png) |
-        | `largediv` | ![](images/progress_bar_largediv.png) |
-        | `tricolor` | ![](images/progress_bar_tricolor.png) |
-        | `default_shaded` | ![](images/progress_bar_default_shaded.png) |
+        | style             | preview                                      |
+        | ----------------- | -------------------------------------------- |
+        | `default`         | ![](images/progress_bar_default.png)         |
+        | `largediv`        | ![](images/progress_bar_largediv.png)        |
+        | `tricolor`        | ![](images/progress_bar_tricolor.png)        |
+        | `default_shaded`  | ![](images/progress_bar_default_shaded.png)  |
         | `largediv_shaded` | ![](images/progress_bar_largediv_shaded.png) |
         | `tricolor_shaded` | ![](images/progress_bar_tricolor_shaded.png) |
-        | `hearts` | ![](images/progress_bar_hearts.png) |
+        | `hearts`          | ![](images/progress_bar_hearts.png)          |
         
         Shaded variants only work for Minecraft 1.16 or later.
     
@@ -690,11 +690,11 @@ You can find the complete configuration file used in this example at <https://gi
 In this example we look at how we can add a color code to the ping depending on how good it is.
 The following table shows the desired color scheme:
 
-| Ping | Color |
-| ---- | ----- |
-| 0 to 49 | Green |
-| 50 to 149 | Yellow |
-| 150 and above | Red |
+| Ping          | Color  |
+| ------------- | ------ |
+| 0 to 49       | Green  |
+| 50 to 149     | Yellow |
+| 150 and above | Red    |
 
 Now we have three cases, but using a single conditional placeholder we can only distinguish two cases.
 We solve this problem by using two conditional placeholders.
@@ -768,13 +768,13 @@ playerComponent: "${player name} ${colored_ping player}"
 In this example we look at how we can add a color code to the tps depending on how good it is.
 The following table shows the desired color scheme:
 
-| TPS | Color |
-| ---- | ----- |
-| Above 20 | Green |
-| 18 to 20 | Green |
+| TPS      | Color  |
+| -------- | ------ |
+| Above 20 | Green  |
+| 18 to 20 | Green  |
 | 15 to 17 | Yellow |
 | 10 to 14 | Orange |
-| 0 to 9 | Red |
+| 0 to 9   | Red    |
 
 We have five cases now, but using a single conditional placeholder we can only distinguish two cases so we must use multiple conditional placeholders.
 We will need four placeholders in total:
@@ -848,10 +848,10 @@ You can edit everything after `replacements:` to suit your needs.
 
 Then you can use the following placeholders:
 
-| Placeholder                     | Description                                                           |
-| ------------------------------- | --------------------------------------------------------------------- |
-| `${custom_prefix viewer}` | Prefix of the player viewing the tab list.                                  |
-| `${custom_prefix player}` | Prefix of a player listed in the tab list. For use in the `playerComponent` |
+| Placeholder                     | Description                                                                 |
+| ------------------------------- | --------------------------------------------------------------------------- |
+| `${custom_prefix viewer}`       | Prefix of the player viewing the tab list.                                  |
+| `${custom_prefix player}`       | Prefix of a player listed in the tab list. For use in the `playerComponent` |
 
 To display the custom prefix for each player in the tab list add the `${custom_prefix player}` custom placeholder before the name:
 ```yaml
@@ -889,12 +889,12 @@ customPlaceholders:
 
 The above code makes the following new placeholders available for use in your config file:
 
-| Placeholder                     | Description                                 |
-| ------------------------------- | ------------------------------------------- |
-| `${server_display_name viewer server}` | Display name of the server of the player viewing the tab list. |
+| Placeholder                            | Description                                                                                     |
+| -------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| `${server_display_name viewer server}` | Display name of the server of the player viewing the tab list.                                  |
 | `${server_display_name player server}` | Display name of the server of a player listed in the tab list. For use in the `playerComponent` |
-| `${server_display_name server}`        | Display name of the server for use in the `serverHeader` of the _Players by Server_ component. |
-| `${server_display_name server:lobby}`  | Display name of a specific server.               |
+| `${server_display_name server}`        | Display name of the server for use in the `serverHeader` of the _Players by Server_ component.  |
+| `${server_display_name server:lobby}`  | Display name of a specific server.                                                              |
 
 *Note:* If you place the custom placeholder code in `config.yml` then it is available to all tab 
 lists. You can alternatively place it in the config file of a specific tab list. Then it is only
@@ -908,7 +908,7 @@ alias.
 
 Here'a a table of where in the file to look and which placeholders to replace with which:
 
-| Where                                                | Look for         | Replace with                           |
+| Where                                                | Look for           | Replace with                           |
 | ---------------------------------------------------- | ------------------ | -------------------------------------- |
 | `header`, `footer`, custom text in `components`      | `${viewer server}` | `${server_display_name viewer server}` |
 | `serverHeader` in the `!players_by_server` component | `${server}`        | `${server_display_name server}`        |
@@ -941,12 +941,12 @@ customPlaceholders:
 
 Then you can use the following placeholders:
 
-| Placeholder                     | Description                                 |
-| ------------------------------- | ------------------------------------------- |
-| `${server_prefix viewer server}` | Prefix of the server of the player viewing the tab list. |
+| Placeholder                      | Description                                                                               |
+| -------------------------------- | ----------------------------------------------------------------------------------------- |
+| `${server_prefix viewer server}` | Prefix of the server of the player viewing the tab list.                                  |
 | `${server_prefix player server}` | Prefix of the server of a player listed in the tab list. For use in the `playerComponent` |
-| `${server_prefix server}`        | Prefix of the server for use in the `serverHeader` of the _Players by Server_ component. |
-| `${server_prefix server:lobby}`  | Prefix of a specific server.               |
+| `${server_prefix server}`        | Prefix of the server for use in the `serverHeader` of the _Players by Server_ component.  |
+| `${server_prefix server:lobby}`  | Prefix of a specific server.                                                              |
 
 #### `${animated_bars}`
 
